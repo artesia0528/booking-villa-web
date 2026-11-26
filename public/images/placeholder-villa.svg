@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1500" role="img" aria-label="Placeholder villa image">
+  <rect width="1200" height="1500" fill="#E8DFD0" />
+  <path d="M180 980V520C180 300 360 140 600 140s420 160 420 380v460" fill="#FAF6EF" />
+  <path d="M260 980V540c0-190 150-330 340-330s340 140 340 330v440" fill="#D8C9B4" />
+  <circle cx="830" cy="360" r="82" fill="#C2673F" opacity="0.55" />
+  <path d="M0 1080c180-70 330-70 500 0s350 70 700-20v440H0z" fill="#2F6F73" opacity="0.75" />
+  <path d="M0 1240c230-60 430-40 620 30s390 60 580-10v240H0z" fill="#6B7F5E" opacity="0.65" />
+  <text x="600" y="1390" text-anchor="middle" font-family="sans-serif" font-size="48" letter-spacing="10" fill="#2B2622" opacity="0.7">PLACEHOLDER IMAGE</text>
+</svg>

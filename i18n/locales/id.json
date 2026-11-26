@@ -1,0 +1,136 @@
+{
+  "app": {
+    "name": "Pemesanan Villa",
+    "tagline": "Pemesanan langsung"
+  },
+  "nav": {
+    "home": "Beranda",
+    "admin": "Admin"
+  },
+  "home": {
+    "title": "Cara yang lebih tenang untuk tiba",
+    "intro": "Pesan langsung dengan villa, tanpa keramaian marketplace.",
+    "eyebrow": "Villa tepi pantai di Bali",
+    "placeholderIntro": "Konten placeholder. Ganti dengan detail properti dan foto yang terverifikasi sebelum peluncuran.",
+    "heroAlt": "Ilustrasi placeholder villa tepi pantai",
+    "villasTitle": "Menginap bersama kami",
+    "villasIntro": "Pilih villa untuk melihat tanggal, harga transparan, dan pemesanan langsung."
+  },
+  "auth": {
+    "loginTitle": "Masuk admin",
+    "email": "Alamat email",
+    "password": "Kata sandi",
+    "signIn": "Masuk",
+    "signingIn": "Memasukkan",
+    "failed": "Tidak dapat masuk. Periksa email dan kata sandi.",
+    "welcome": "Masuk sebagai",
+    "signOut": "Keluar",
+    "redirecting": "Membuka admin"
+  },
+  "cta": {
+    "bookDirect": "Pesan Langsung",
+    "askWhatsApp": "Tanya via WhatsApp",
+    "viewBookingCom": "Lihat di Booking.com",
+    "viewVilla": "Lihat villa",
+    "payNow": "Bayar sekarang",
+    "backHome": "Kembali ke beranda"
+  },
+  "form": {
+    "checkIn": "Check-in",
+    "checkOut": "Check-out",
+    "adults": "Dewasa",
+    "children": "Anak",
+    "currency": "Mata uang",
+    "language": "Bahasa",
+    "startDate": "Tanggal mulai",
+    "endDate": "Tanggal selesai",
+    "total": "Total",
+    "guestName": "Nama lengkap",
+    "guestEmail": "Alamat email",
+    "guestPhone": "Telepon atau WhatsApp",
+    "notes": "Ada yang perlu kami ketahui?",
+    "requestQuote": "Cek tanggal dan harga",
+    "creating": "Membuat hold pemesanan",
+    "checking": "Memeriksa tanggal"
+  },
+  "booking": {
+    "title": "Pemesanan Anda",
+    "intro": "Tanggal Anda ditahan selama pembayaran diselesaikan.",
+    "reference": "Referensi pemesanan",
+    "statusLabel": "Status pemesanan",
+    "paymentTitle": "Pembayaran",
+    "paymentIntro": "Bayar dengan aman melalui checkout hosted untuk mengonfirmasi menginap.",
+    "confirmed": "Terkonfirmasi",
+    "hold": "Ditahan untuk pembayaran",
+    "pending_request": "Permintaan menunggu",
+    "cancelled": "Dibatalkan",
+    "expired": "Kedaluwarsa",
+    "pending": "Menunggu pembayaran",
+    "paid": "Dibayar",
+    "failed": "Pembayaran gagal",
+    "refunded": "Dikembalikan",
+    "returnSuccess": "Anda kembali dari checkout. Status pembayaran diperbarui di sini setelah Xendit mengonfirmasi.",
+    "returnCancel": "Checkout dibatalkan. Hold Anda berlaku hingga kedaluwarsa.",
+    "expiresAt": "Hold berakhir",
+    "paymentPendingNote": "Halaman diperbarui otomatis saat pembayaran menunggu.",
+    "paymentPaidNote": "Pembayaran diterima. Pemesanan ini dikonfirmasi.",
+    "paymentFailedNote": "Pembayaran tidak selesai. Anda dapat memulai checkout baru selama hold masih aktif.",
+    "notFound": "Kami tidak menemukan pemesanan ini.",
+    "nights": "Malam",
+    "guests": "Tamu"
+  },
+  "availability": {
+    "available": "Tanggal ini tersedia.",
+    "unavailable": "Tanggal ini tidak tersedia. Coba rentang lain.",
+    "quoteNeeded": "Pilih tanggal yang valid untuk melihat harga."
+  },
+  "placeholder": {
+    "label": "Placeholder",
+    "image": "Gambar placeholder",
+    "pricing": "Harga placeholder belum terverifikasi",
+    "content": "Konten placeholder menunggu detail terverifikasi.",
+    "tax": "Pajak placeholder"
+  },
+  "pricing": {
+    "baseNight": "Malam dasar",
+    "season": "Penyesuaian musim",
+    "specialDay": "Penyesuaian hari khusus",
+    "weekend": "Penyesuaian akhir pekan",
+    "extraGuest": "Tamu tambahan",
+    "fee": "Biaya",
+    "discount": "Diskon lama menginap",
+    "tax": "Pajak"
+  },
+  "source": {
+    "website": "Situs web",
+    "whatsapp": "WhatsApp",
+    "booking_com": "Booking.com"
+  },
+  "season": {
+    "dry": "Musim kemarau",
+    "rainy": "Musim hujan",
+    "high": "Musim ramai",
+    "peak": "Musim puncak",
+    "special": "Hari khusus"
+  },
+  "currency": {
+    "IDR": "Rupiah Indonesia",
+    "USD": "Dolar AS",
+    "EUR": "Euro",
+    "AUD": "Dolar Australia"
+  },
+  "empty": {
+    "default": "Belum ada yang ditampilkan"
+  },
+  "error": {
+    "generic": "Terjadi kesalahan. Silakan coba lagi."
+  },
+  "seo": {
+    "homeTitle": "Pemesanan langsung villa tepi pantai di Bali",
+    "homeDescription": "Jelajahi villa dan ajukan pemesanan langsung dengan harga placeholder yang transparan.",
+    "villaTitle": "Detail villa",
+    "villaDescription": "Lihat ketersediaan, harga, dan pesan langsung dengan villa.",
+    "bookingTitle": "Pemesanan dan pembayaran",
+    "bookingDescription": "Tinjau pemesanan Anda dan selesaikan pembayaran hosted yang aman."
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "name": "booking-villa-web",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "nuxt build",
+    "db:check": "drizzle-kit check",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "tsx server/db/migrate.ts",
+    "db:seed": "tsx server/db/seeds/seed.ts",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare",
+    "test": "vitest run tests/unit",
+    "test:db": "vitest run tests/integration"
+  },
+  "dependencies": {
+    "@better-auth/drizzle-adapter": "^1.7.28",
+    "@nuxt/eslint": "^1.17.0",
+    "@nuxt/fonts": "^1.2.1",
+    "@nuxt/hints": "^1.1.6",
+    "@nuxt/image": "^2.2.1",
+    "@vueuse/nuxt": "^15.1.0",
+    "better-auth": "^1.7.28",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "drizzle-orm": "^0.45.4",
+    "eslint": "^10.15.0",
+    "nuxt": "^4.7.0",
+    "postgres": "^4.1.1",
+    "shadcn-nuxt": "^2.9.0",
+    "tailwind-merge": "^3.7.1",
+    "vue": "^3.5.45",
+    "vue-router": "^5.4.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@nuxtjs/i18n": "^10.7.0",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^26.6.11",
+    "drizzle-kit": "^0.31.11",
+    "tailwindcss": "^4.3.5",
+    "tsx": "^4.23.15",
+    "typescript": "^6.0.3",
+    "vitest": "^5.1.2",
+    "vue-tsc": "^3.3.14"
+  }
+}
