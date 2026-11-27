@@ -2,6 +2,7 @@ import { and, eq } from 'drizzle-orm'
 import { drizzle } from 'drizzle-orm/postgres-js'
 import postgres from 'postgres'
 import * as schema from '../schema'
+import { seedMarketing } from './marketing'
 
 const connectionString = process.env.DATABASE_URL ?? 'postgres://postgres:postgres@localhost:5432/booking_villa'
 const client = postgres(connectionString, { max: 1 })
@@ -24,6 +25,8 @@ if (!villa) {
   await client.end()
   throw new Error(`Unable to load seed villa: ${slug}`)
 }
+
+await seedMarketing(db, villa.id)
 
 await db.insert(schema.villaTranslations).values([
   { villaId: villa.id, locale: 'en', name: 'Sample Villa', description: 'Placeholder villa for local development.' },

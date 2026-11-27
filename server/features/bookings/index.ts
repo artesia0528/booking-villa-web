@@ -1,4 +1,6 @@
+export { approveAdminRequest, cancelAdminBooking, getAdminBooking, listAdminBookings } from './admin-service'
 export { createBooking, getBooking, transitionBooking } from './service'
+export { expireStaleHolds } from './expiry'
 export { findBookingByCode, transitionBookingStatusWith } from './repository'
 export { BookingError } from './types'
 export type { BookingRecord } from './repository'

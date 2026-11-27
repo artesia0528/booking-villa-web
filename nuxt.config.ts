@@ -29,8 +29,8 @@ export default defineNuxtConfig({
     strategy: 'prefix',
     defaultLocale: 'en',
     locales: [
-      { code: 'en', name: 'English', language: 'en-US', file: 'en.json' },
-      { code: 'id', name: 'Bahasa Indonesia', language: 'id-ID', file: 'id.json' }
+      { code: 'en', name: 'English', language: 'en-US', files: ['en.json', 'en/public.json'] },
+      { code: 'id', name: 'Bahasa Indonesia', language: 'id-ID', files: ['id.json', 'id/public.json'] }
     ]
   },
   shadcn: {
@@ -49,6 +49,14 @@ export default defineNuxtConfig({
     }
   },
   nitro: {
-    experimental: { tasks: true }
+    experimental: { tasks: true },
+    tasks: {
+      'payments:reconcile': { description: 'Reconcile and expire stale payment sessions' },
+      'bookings:expire-holds': { description: 'Expire stale booking holds and release availability' },
+      'ops:sweep': { description: 'Reconcile payments then expire stale booking holds' }
+    },
+    scheduledTasks: {
+      '*/5 * * * *': 'ops:sweep'
+    }
   }
 })

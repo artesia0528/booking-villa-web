@@ -1,21 +1,4 @@
 {
-  "app": {
-    "name": "Villa Booking",
-    "tagline": "Direct booking"
-  },
-  "nav": {
-    "home": "Home",
-    "admin": "Admin"
-  },
-  "home": {
-    "title": "A quieter way to arrive",
-    "intro": "Direct booking with the villa, without the marketplace noise.",
-    "eyebrow": "Bali beachfront villas",
-    "placeholderIntro": "Placeholder content. Replace with verified property details and photography before launch.",
-    "heroAlt": "Placeholder illustration of a coastal villa",
-    "villasTitle": "Stay with us",
-    "villasIntro": "Choose a villa to see dates, transparent pricing, and direct booking."
-  },
   "auth": {
     "loginTitle": "Admin sign in",
     "email": "Email address",
@@ -27,13 +10,26 @@
     "signOut": "Sign out",
     "redirecting": "Opening admin"
   },
-  "cta": {
-    "bookDirect": "Book Direct",
-    "askWhatsApp": "Ask via WhatsApp",
-    "viewBookingCom": "View on Booking.com",
-    "viewVilla": "View villa",
-    "payNow": "Pay now",
-    "backHome": "Back to home"
+  "admin": {
+    "title": "Bookings",
+    "bookings": "bookings",
+    "all": "All",
+    "guest": "Guest",
+    "villa": "Villa",
+    "dates": "Dates",
+    "source": "Source",
+    "status": "Status",
+    "actions": "Actions",
+    "confirm": "Approve",
+    "cancel": "Cancel",
+    "cancelQuestion": "Cancel this booking?",
+    "back": "Back to bookings",
+    "detailTitle": "Booking detail",
+    "breakdown": "Price snapshot",
+    "emptyDetail": "Select a booking to see its details.",
+    "noBookings": "No bookings match these filters.",
+    "previous": "Previous",
+    "next": "Next"
   },
   "form": {
     "checkIn": "Check-in",
@@ -124,13 +120,5 @@
   },
   "error": {
     "generic": "Something went wrong. Please try again."
-  },
-  "seo": {
-    "homeTitle": "Direct beachfront villa booking in Bali",
-    "homeDescription": "Browse villas and request a direct booking with transparent placeholder pricing.",
-    "villaTitle": "Villa details",
-    "villaDescription": "Check availability, pricing, and book directly with the villa.",
-    "bookingTitle": "Booking and payment",
-    "bookingDescription": "Review your booking and complete secure hosted payment."
   }
 }

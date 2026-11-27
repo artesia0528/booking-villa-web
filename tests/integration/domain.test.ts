@@ -58,6 +58,17 @@ describeDb('villa and availability services', () => {
     expect((await listVillas('id')).find((villa) => villa.slug === 'fallback-villa')?.name).toBe('Fallback Villa')
   })
 
+  it('returns locale-aware hero images for villa cards', async () => {
+    const en = (await listVillas('en')).find((villa) => villa.slug === 'sample-villa')
+    const id = (await listVillas('id')).find((villa) => villa.slug === 'sample-villa')
+
+    expect(en?.heroImage).toMatchObject({
+      url: '/images/placeholder-villa.svg',
+      alt: 'Placeholder villa exterior'
+    })
+    expect(id?.heroImage?.alt).toBe('Placeholder eksterior villa')
+  })
+
   it('returns villa detail with images', async () => {
     const db = drizzle(client, { schema })
     await db.insert(schema.villaImages).values({

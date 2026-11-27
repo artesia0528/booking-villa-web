@@ -5,6 +5,7 @@ import type { UserRole } from '../types'
 export const statement = {
   ...defaultStatements,
   villa: ['create', 'update', 'delete'],
+  booking: ['read', 'update'],
   pricing: ['update'],
   season: ['update'],
   tax: ['update']
@@ -16,12 +17,14 @@ export const roles = {
   admin: ac.newRole({
     ...adminAc.statements,
     villa: ['create', 'update', 'delete'],
+    booking: ['read', 'update'],
     pricing: ['update'],
     season: ['update'],
     tax: ['update']
   }),
   staff: ac.newRole({
-    villa: ['create', 'update']
+    villa: ['create', 'update'],
+    booking: ['read', 'update']
   })
 }
 

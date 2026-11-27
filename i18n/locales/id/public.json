@@ -1,0 +1,105 @@
+{
+  "app": {
+    "name": "Pemesanan Villa",
+    "tagline": "Pemesanan langsung"
+  },
+  "nav": {
+    "home": "Beranda",
+    "villas": "Villa",
+    "admin": "Admin",
+    "menu": "Menu",
+    "close": "Tutup",
+    "primary": "Navigasi utama",
+    "mobile": "Navigasi seluler",
+    "footer": "Navigasi footer"
+  },
+  "home": {
+    "title": "Cara yang lebih tenang untuk tiba",
+    "intro": "Pesan langsung dengan villa, tanpa keramaian marketplace.",
+    "eyebrow": "Villa tepi pantai di Bali",
+    "previewNote": "Detail properti dan foto sedang diselesaikan sebelum peluncuran.",
+    "heroAlt": "Ilustrasi placeholder villa tepi pantai",
+    "villasTitle": "Menginap bersama kami",
+    "villasIntro": "Pilih villa untuk melihat tanggal, harga transparan, dan pemesanan langsung.",
+    "viewAllVillas": "Lihat semua villa",
+    "directEyebrow": "Langsung dengan villa",
+    "directTitle": "Cara memesan yang sederhana",
+    "directIntro": "Periksa tanggal, lihat penawaran harga, lalu bayar melalui checkout hosted villa.",
+    "step1Title": "Pilih tanggal",
+    "step1Description": "Pilih villa, tanggal, dan jumlah tamu yang sesuai.",
+    "step2Title": "Periksa harga",
+    "step2Description": "Lihat rincian harga lengkap sebelum memutuskan.",
+    "step3Title": "Bayar dengan aman",
+    "step3Description": "Selesaikan pembayaran hosted untuk mengonfirmasi pemesanan.",
+    "closingTitle": "Siap saat Anda siap",
+    "closingIntro": "Jelajahi villa atau tanyakan detail kepada host sebelum memesan.",
+    "faqTitle": "Yang perlu diketahui"
+  },
+  "faq": {
+    "arrival": {
+      "question": "Kapan saya bisa check-in?",
+      "answer": "Waktu check-in dan check-out akan dikonfirmasi bersama detail properti sebelum peluncuran."
+    },
+    "payment": {
+      "question": "Bagaimana cara membayar?",
+      "answer": "Pemesanan langsung dibayar melalui checkout hosted yang aman. Status pembayaran diperbarui di halaman pemesanan."
+    },
+    "cancellation": {
+      "question": "Apa kebijakan pembatalan?",
+      "answer": "Kebijakan akan dipublikasikan setelah dikonfirmasi villa."
+    }
+  },
+  "villas": {
+    "eyebrow": "Koleksi",
+    "title": "Pilih villa",
+    "intro": "Jelajahi villa, lalu buka salah satu untuk melihat tanggal, harga, dan pemesanan langsung.",
+    "closing": "Butuh detail tertentu dikonfirmasi sebelum memesan? Tanyakan langsung kepada host."
+  },
+  "hub": {
+    "breadcrumb": "Breadcrumb",
+    "anchorLabel": "Bagian villa",
+    "galleryTitle": "Galeri",
+    "galleryIntro": "Caption foto dan gambar properti akan diganti dengan media terverifikasi sebelum peluncuran.",
+    "aboutTitle": "Tentang villa ini",
+    "locationTitle": "Lokasi",
+    "locationIntro": "Arah dan jarak terverifikasi akan ditambahkan sebelum peluncuran.",
+    "facilitiesTitle": "Fasilitas",
+    "facility1Title": "Kolam renang",
+    "facility1Body": "Detail kolam renang akan dikonfirmasi dengan pemilik.",
+    "facility2Title": "Wi-Fi",
+    "facility2Body": "Detail jangkauan dan akses akan dikonfirmasi dengan pemilik.",
+    "facility3Title": "Dapur",
+    "facility3Body": "Fasilitas dapur akan dikonfirmasi dengan pemilik.",
+    "faqTitle": "Yang perlu diketahui",
+    "bookingTitle": "Periksa tanggal Anda",
+    "bookingIntro": "Ajukan pemesanan langsung dengan harga yang dihitung server. Pembayaran dilakukan pada langkah berikutnya."
+  },
+  "cta": {
+    "bookDirect": "Pesan Langsung",
+    "askWhatsApp": "Tanya via WhatsApp",
+    "viewBookingCom": "Lihat di Booking.com",
+    "viewVilla": "Lihat villa",
+    "payNow": "Bayar sekarang",
+    "backHome": "Kembali ke beranda"
+  },
+  "footer": {
+    "note": "Pemesanan langsung dengan villa. Detail kontak dan halaman legal ditambahkan sebelum peluncuran.",
+    "explore": "Jelajahi",
+    "stay": "Menginap",
+    "preview": "Pratinjau sebelum peluncuran. Detail properti dan foto sedang diselesaikan."
+  },
+  "state": {
+    "loading": "Memuat",
+    "notFound": "Halaman tidak ditemukan"
+  },
+  "seo": {
+    "homeTitle": "Pemesanan langsung villa tepi pantai di Bali",
+    "homeDescription": "Jelajahi villa dan ajukan pemesanan langsung dengan harga placeholder yang transparan.",
+    "villasTitle": "Villa",
+    "villasDescription": "Jelajahi koleksi villa dan ajukan pemesanan langsung dengan harga transparan.",
+    "villaTitle": "Detail villa",
+    "villaDescription": "Lihat ketersediaan, harga, dan pesan langsung dengan villa.",
+    "bookingTitle": "Pemesanan dan pembayaran",
+    "bookingDescription": "Tinjau pemesanan Anda dan selesaikan pembayaran hosted yang aman."
+  }
+}

@@ -1,1 +1,1 @@
-export { getVillaBySlug, listVillas } from './service'
+export { getVillaBySlug, listGalleryItems, listVillas } from './service'

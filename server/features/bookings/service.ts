@@ -22,8 +22,11 @@ const ALLOWED_SOURCES: Record<BookingStatus, BookingStatus[]> = {
   expired: ['hold']
 }
 
-function isConflict(error: unknown) {
-  const code = (error as { code?: string }).code ?? ''
+export function isConflict(error: unknown) {
+  const code = (error as { code?: string }).code
+    ?? (error as { cause?: { code?: string } }).cause?.code
+    ?? ''
+
   return code === '23P01' || code === '23505'
 }
 

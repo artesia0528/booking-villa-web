@@ -1,0 +1,105 @@
+{
+  "app": {
+    "name": "Villa Booking",
+    "tagline": "Direct booking"
+  },
+  "nav": {
+    "home": "Home",
+    "villas": "Villas",
+    "admin": "Admin",
+    "menu": "Menu",
+    "close": "Close",
+    "primary": "Primary navigation",
+    "mobile": "Mobile navigation",
+    "footer": "Footer navigation"
+  },
+  "home": {
+    "title": "A quieter way to arrive",
+    "intro": "Direct booking with the villa, without the marketplace noise.",
+    "eyebrow": "Bali beachfront villas",
+    "previewNote": "Property details and photography are being finalized before launch.",
+    "heroAlt": "Placeholder illustration of a coastal villa",
+    "villasTitle": "Stay with us",
+    "villasIntro": "Choose a villa to see dates, transparent pricing, and direct booking.",
+    "viewAllVillas": "View all villas",
+    "directEyebrow": "Direct with the villa",
+    "directTitle": "A simple way to book",
+    "directIntro": "Review the dates, see the quote, and pay through the villa's hosted checkout.",
+    "step1Title": "Choose your dates",
+    "step1Description": "Pick the villa, dates, and guests that fit your stay.",
+    "step2Title": "Review the quote",
+    "step2Description": "See the full price breakdown before you decide.",
+    "step3Title": "Pay securely",
+    "step3Description": "Complete hosted payment to confirm the booking.",
+    "closingTitle": "Ready when you are",
+    "closingIntro": "Browse the villas or ask the host a question before you book.",
+    "faqTitle": "Good to know"
+  },
+  "faq": {
+    "arrival": {
+      "question": "When can I check in?",
+      "answer": "Check-in and check-out times will be confirmed with verified property details before launch."
+    },
+    "payment": {
+      "question": "How do I pay?",
+      "answer": "Direct bookings are paid through the secure hosted checkout. Payment status updates on your booking page."
+    },
+    "cancellation": {
+      "question": "What is the cancellation policy?",
+      "answer": "The policy will be published once confirmed by the villa."
+    }
+  },
+  "villas": {
+    "eyebrow": "The collection",
+    "title": "Find your villa",
+    "intro": "Browse the villas, then open a stay to check dates, pricing, and direct booking.",
+    "closing": "Need a detail confirmed before you book? Ask the host directly."
+  },
+  "hub": {
+    "breadcrumb": "Breadcrumb",
+    "anchorLabel": "Villa sections",
+    "galleryTitle": "Gallery",
+    "galleryIntro": "Photo captions and property imagery will be replaced with verified media before launch.",
+    "aboutTitle": "About this villa",
+    "locationTitle": "Location",
+    "locationIntro": "Verified directions and nearby distances will be added before launch.",
+    "facilitiesTitle": "Facilities",
+    "facility1Title": "Pool",
+    "facility1Body": "Pool details will be confirmed with the owner.",
+    "facility2Title": "Wi-Fi",
+    "facility2Body": "Coverage and access details will be confirmed with the owner.",
+    "facility3Title": "Kitchen",
+    "facility3Body": "Kitchen facilities will be confirmed with the owner.",
+    "faqTitle": "Good to know",
+    "bookingTitle": "Check your dates",
+    "bookingIntro": "Request a direct booking with a live server-calculated quote. Payment is completed in the next step."
+  },
+  "cta": {
+    "bookDirect": "Book Direct",
+    "askWhatsApp": "Ask via WhatsApp",
+    "viewBookingCom": "View on Booking.com",
+    "viewVilla": "View villa",
+    "payNow": "Pay now",
+    "backHome": "Back to home"
+  },
+  "footer": {
+    "note": "Direct booking with the villa. Verified contact details and legal pages are added before launch.",
+    "explore": "Explore",
+    "stay": "Your stay",
+    "preview": "Pre-launch preview. Property details and photography are being finalized."
+  },
+  "state": {
+    "loading": "Loading",
+    "notFound": "Page not found"
+  },
+  "seo": {
+    "homeTitle": "Direct beachfront villa booking in Bali",
+    "homeDescription": "Browse villas and request a direct booking with transparent placeholder pricing.",
+    "villasTitle": "Villas",
+    "villasDescription": "Browse the villa collection and request a direct stay with transparent pricing.",
+    "villaTitle": "Villa details",
+    "villaDescription": "Check availability, pricing, and book directly with the villa.",
+    "bookingTitle": "Booking and payment",
+    "bookingDescription": "Review your booking and complete secure hosted payment."
+  }
+}

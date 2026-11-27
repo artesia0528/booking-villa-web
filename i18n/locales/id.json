@@ -1,21 +1,4 @@
 {
-  "app": {
-    "name": "Pemesanan Villa",
-    "tagline": "Pemesanan langsung"
-  },
-  "nav": {
-    "home": "Beranda",
-    "admin": "Admin"
-  },
-  "home": {
-    "title": "Cara yang lebih tenang untuk tiba",
-    "intro": "Pesan langsung dengan villa, tanpa keramaian marketplace.",
-    "eyebrow": "Villa tepi pantai di Bali",
-    "placeholderIntro": "Konten placeholder. Ganti dengan detail properti dan foto yang terverifikasi sebelum peluncuran.",
-    "heroAlt": "Ilustrasi placeholder villa tepi pantai",
-    "villasTitle": "Menginap bersama kami",
-    "villasIntro": "Pilih villa untuk melihat tanggal, harga transparan, dan pemesanan langsung."
-  },
   "auth": {
     "loginTitle": "Masuk admin",
     "email": "Alamat email",
@@ -27,13 +10,26 @@
     "signOut": "Keluar",
     "redirecting": "Membuka admin"
   },
-  "cta": {
-    "bookDirect": "Pesan Langsung",
-    "askWhatsApp": "Tanya via WhatsApp",
-    "viewBookingCom": "Lihat di Booking.com",
-    "viewVilla": "Lihat villa",
-    "payNow": "Bayar sekarang",
-    "backHome": "Kembali ke beranda"
+  "admin": {
+    "title": "Pemesanan",
+    "bookings": "pemesanan",
+    "all": "Semua",
+    "guest": "Tamu",
+    "villa": "Villa",
+    "dates": "Tanggal",
+    "source": "Sumber",
+    "status": "Status",
+    "actions": "Aksi",
+    "confirm": "Setujui",
+    "cancel": "Batalkan",
+    "cancelQuestion": "Batalkan pemesanan ini?",
+    "back": "Kembali ke pemesanan",
+    "detailTitle": "Detail pemesanan",
+    "breakdown": "Rincian harga",
+    "emptyDetail": "Pilih pemesanan untuk melihat detailnya.",
+    "noBookings": "Tidak ada pemesanan yang cocok.",
+    "previous": "Sebelumnya",
+    "next": "Berikutnya"
   },
   "form": {
     "checkIn": "Check-in",
@@ -48,9 +44,9 @@
     "guestName": "Nama lengkap",
     "guestEmail": "Alamat email",
     "guestPhone": "Telepon atau WhatsApp",
-    "notes": "Ada yang perlu kami ketahui?",
-    "requestQuote": "Cek tanggal dan harga",
-    "creating": "Membuat hold pemesanan",
+    "notes": "Ada yang perlu kami tahu?",
+    "requestQuote": "Periksa tanggal dan harga",
+    "creating": "Membuat hold",
     "checking": "Memeriksa tanggal"
   },
   "booking": {
@@ -60,7 +56,7 @@
     "statusLabel": "Status pemesanan",
     "paymentTitle": "Pembayaran",
     "paymentIntro": "Bayar dengan aman melalui checkout hosted untuk mengonfirmasi menginap.",
-    "confirmed": "Terkonfirmasi",
+    "confirmed": "Dikonfirmasi",
     "hold": "Ditahan untuk pembayaran",
     "pending_request": "Permintaan menunggu",
     "cancelled": "Dibatalkan",
@@ -70,10 +66,10 @@
     "failed": "Pembayaran gagal",
     "refunded": "Dikembalikan",
     "returnSuccess": "Anda kembali dari checkout. Status pembayaran diperbarui di sini setelah Xendit mengonfirmasi.",
-    "returnCancel": "Checkout dibatalkan. Hold Anda berlaku hingga kedaluwarsa.",
-    "expiresAt": "Hold berakhir",
-    "paymentPendingNote": "Halaman diperbarui otomatis saat pembayaran menunggu.",
-    "paymentPaidNote": "Pembayaran diterima. Pemesanan ini dikonfirmasi.",
+    "returnCancel": "Checkout dibatalkan. Hold Anda tetap aktif hingga kedaluwarsa.",
+    "expiresAt": "Hold kedaluwarsa",
+    "paymentPendingNote": "Halaman diperbarui otomatis selama pembayaran menunggu.",
+    "paymentPaidNote": "Pembayaran diterima. Pemesanan dikonfirmasi.",
     "paymentFailedNote": "Pembayaran tidak selesai. Anda dapat memulai checkout baru selama hold masih aktif.",
     "notFound": "Kami tidak menemukan pemesanan ini.",
     "nights": "Malam",
@@ -124,13 +120,5 @@
   },
   "error": {
     "generic": "Terjadi kesalahan. Silakan coba lagi."
-  },
-  "seo": {
-    "homeTitle": "Pemesanan langsung villa tepi pantai di Bali",
-    "homeDescription": "Jelajahi villa dan ajukan pemesanan langsung dengan harga placeholder yang transparan.",
-    "villaTitle": "Detail villa",
-    "villaDescription": "Lihat ketersediaan, harga, dan pesan langsung dengan villa.",
-    "bookingTitle": "Pemesanan dan pembayaran",
-    "bookingDescription": "Tinjau pemesanan Anda dan selesaikan pembayaran hosted yang aman."
   }
 }

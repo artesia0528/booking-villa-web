@@ -43,3 +43,5 @@ npm run build
 npm run build
 npm run preview
 ```
+
+Nitro tasks are registered in `nuxt.config.ts`. `ops:sweep` reconciles payments and expires stale holds every five minutes on supported presets; unsupported presets must call it from an authenticated external cron. Tasks are idempotent and serialized by a Postgres advisory lock.

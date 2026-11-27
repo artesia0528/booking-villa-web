@@ -1,35 +1,90 @@
 <script setup lang="ts">
-import { computed } from 'vue'
-import { authClient } from '~/features/auth/auth-client'
-import { useAuth } from '~/features/auth/composables/useAuth'
+import { onMounted, watch } from 'vue'
+import { useAdminBookings } from '~/features/admin/composables/useAdminBookings'
 
-definePageMeta({ middleware: 'admin' })
+definePageMeta({ middleware: 'admin', layout: 'admin' })
 
 const { t } = useI18n()
-const localePath = useLocalePath()
-const { data: session } = await useAuth()
+const admin = useAdminBookings()
 
-useHead({ title: computed(() => `${t('nav.admin')} · ${t('app.name')}`) })
+useHead({
+  title: t('admin.title'),
+  meta: [{ name: 'robots', content: 'noindex,nofollow' }]
+})
 
-async function signOut() {
-  await authClient.signOut()
-  await navigateTo(localePath({ name: 'admin-login' }))
+const statusOptions = computed(() => [
+  { value: '', label: t('admin.all') },
+  ...(['hold', 'pending_request', 'confirmed', 'cancelled', 'expired'] as const)
+    .map(value => ({ value, label: t(`booking.${value}`) }))
+])
+
+const sourceOptions = computed(() => [
+  { value: '', label: t('admin.all') },
+  ...(['website', 'whatsapp', 'booking_com'] as const)
+    .map(value => ({ value, label: t(`source.${value}`) }))
+])
+
+function runAction(code: string, action: 'confirm' | 'cancel') {
+  if (action === 'cancel' && !window.confirm(t('admin.cancelQuestion'))) return
+  void admin.update(code, action)
 }
+
+function move(offset: number) {
+  admin.filters.offset = Math.max(0, offset)
+  void admin.loadList()
+}
+
+watch(() => [admin.filters.status, admin.filters.source], () => {
+  admin.filters.offset = 0
+  void admin.loadList()
+})
+
+onMounted(() => { void admin.loadList() })
 </script>
 
 <template>
   <main class="min-h-screen bg-sand py-16">
     <AppSection>
-      <div class="flex flex-wrap items-end justify-between gap-6">
-        <div>
-          <h1 class="font-display text-4xl text-ink sm:text-5xl">{{ $t('nav.admin') }}</h1>
-          <p v-if="session?.user" class="mt-3 text-sm text-ink/75">
-            {{ $t('auth.welcome') }} {{ session.user.email }}
-          </p>
-        </div>
-        <Button variant="secondary" @click="signOut">{{ $t('auth.signOut') }}</Button>
+      <h1 class="font-display text-4xl text-ink sm:text-5xl">{{ t('admin.title') }}</h1>
+
+      <div class="mt-10 grid gap-4 sm:grid-cols-2 lg:max-w-xl">
+        <Select v-model="admin.filters.status" :label="t('admin.status')" :options="statusOptions" />
+        <Select v-model="admin.filters.source" :label="t('admin.source')" :options="sourceOptions" />
       </div>
-      <EmptyState class="mt-10" :title="$t('empty.default')" />
+
+      <ErrorState v-if="admin.error.value" class="mt-8" :description="admin.error.value" />
+
+      <div v-else-if="admin.busy.value && !admin.list.value.items.length" class="mt-8">
+        <LoadingState />
+      </div>
+
+      <div v-else class="mt-8">
+        <AdminBookingTable
+          v-if="admin.list.value.items.length"
+          :items="admin.list.value.items"
+          @confirm="runAction($event, 'confirm')"
+          @cancel="runAction($event, 'cancel')"
+        />
+        <EmptyState v-else :title="t('admin.noBookings')" />
+      </div>
+
+      <div class="mt-6 flex items-center justify-between gap-4 text-sm text-ink/80">
+        <Button
+          variant="secondary"
+          :disabled="admin.busy.value || admin.filters.offset === 0"
+          @click="move(admin.filters.offset - admin.filters.limit)"
+        >
+          {{ t('admin.previous') }}
+        </Button>
+        <span>{{ admin.list.value.total }} {{ t('admin.bookings') }}</span>
+        <Button
+          variant="secondary"
+          :disabled="admin.busy.value || admin.filters.offset + admin.filters.limit >= admin.list.value.total"
+          @click="move(admin.filters.offset + admin.filters.limit)"
+        >
+          {{ t('admin.next') }}
+        </Button>
+      </div>
     </AppSection>
   </main>
 </template>

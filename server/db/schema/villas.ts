@@ -16,6 +16,7 @@ import {
 } from 'drizzle-orm/pg-core'
 
 export const localeCode = pgEnum('locale_code', ['en', 'id'])
+export const mediaType = pgEnum('media_type', ['image', 'video'])
 
 export const villas = pgTable('villas', {
   id: uuid('id').primaryKey().default(sql`pg_catalog.gen_random_uuid()`),
@@ -61,10 +62,14 @@ export const villaImages = pgTable('villa_images', {
   url: text('url').notNull(),
   alt: text('alt'),
   locale: localeCode('locale'),
+  category: text('category').notNull().default('villa'),
+  mediaType: mediaType('media_type').notNull().default('image'),
   sortOrder: integer('sort_order').notNull().default(0),
   isHero: boolean('is_hero').notNull().default(false),
   createdAt: timestamp('created_at', { withTimezone: true }).notNull().defaultNow()
 }, (table) => [
   index('villa_images_villa_idx').on(table.villaId),
-  check('villa_images_sort_chk', sql`sort_order >= 0`)
+  index('villa_images_category_idx').on(table.category),
+  check('villa_images_sort_chk', sql`sort_order >= 0`),
+  check('villa_images_category_chk', sql`length(category) > 0`)
 ])

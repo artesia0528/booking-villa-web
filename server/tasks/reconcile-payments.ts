@@ -1,4 +1,4 @@
-import { reconcileDuePayments } from '../features/payments'
+import { reconcilePaymentsTask } from '../features/ops'
 
 export default defineTask({
   meta: {
@@ -6,7 +6,6 @@ export default defineTask({
     description: 'Reconcile and expire stale payment sessions'
   },
   async run() {
-    const results = await reconcileDuePayments()
-    return { result: { reconciled: results.length } }
+    return { result: await reconcilePaymentsTask() }
   }
 })

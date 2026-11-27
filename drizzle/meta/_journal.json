@@ -29,6 +29,20 @@
       "when": 1795701146437,
       "tag": "0003_payment_provider_payment_id",
       "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1795708376788,
+      "tag": "0004_jittery_star_brand",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1795710225991,
+      "tag": "0005_smooth_ultimatum",
+      "breakpoints": true
     }
   ]
 }

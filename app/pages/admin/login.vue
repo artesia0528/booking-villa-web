@@ -2,6 +2,8 @@
 import { computed } from 'vue'
 import LoginForm from '~/features/auth/components/LoginForm.vue'
 
+definePageMeta({ layout: 'admin' })
+
 const route = useRoute()
 const { t } = useI18n()
 

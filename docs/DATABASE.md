@@ -30,6 +30,14 @@ npm run db:seed
 
 The seed inserts clearly flagged placeholder records only. Replace them before launch. The seed is idempotent and safe to rerun.
 
+## Marketing content
+
+- `content_pages` stores localized public page copy and SEO metadata by `(slug, locale)`.
+- `content_blocks` stores localized reusable facilities, FAQ, highlights, and policies with locale fallback to English.
+- `booking_requests` stores WhatsApp/contact enquiries with a server-generated quote reference; requests never block inventory.
+- Public reads use `GET /api/content/pages/[slug]`, `GET /api/content/blocks`, and `GET /api/gallery`.
+- Public writes use rate-limited `POST /api/booking/requests`; admin approval later creates a real booking and blocks dates.
+
 ## Admin bootstrap
 
 Public sign-up is disabled. Create the first admin with the Better Auth CLI; the password is prompted and never stored in the repo.

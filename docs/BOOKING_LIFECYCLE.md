@@ -10,6 +10,8 @@ Statuses are explicit and stored on every booking. Payment status is separate an
 | `cancelled` | Cancelled by guest or admin | No |
 | `expired` | Hold expired without verified payment | No |
 
+Contact requests created by `POST /api/booking/requests` live in `booking_requests` with status `pending`, `approved`, `rejected`, or `expired`. They do not create a booking or block dates until an authorized admin approves them.
+
 ## Transitions
 
 ```text
@@ -43,5 +45,8 @@ confirmed -> cancelled
 - Browser success/cancel redirects are informational only; `GET /api/payments/[code]` reads the authoritative database status.
 - `POST /api/webhooks/xendit` verifies `x-callback-token`, re-fetches the session, checks amount and reference against the price snapshot, and for paid events re-fetches the payment before confirming.
 - Webhook events are idempotent on `providerEventId`; duplicate or late failure events never downgrade a confirmed booking.
-- `payments:reconcile` queries due pending payments and applies the provider status; deployers must configure Nitro task scheduling or an external cron.
-- Refunds and admin approval of WhatsApp requests are deferred and must not be inferred from payment status.
+- `ops:sweep` runs every five minutes in `nuxt.config.ts`, reconciles due pending payments, then expires stale `hold` bookings; a Postgres advisory lock serializes all ops tasks across instances.
+- Manual tasks are `payments:reconcile`, `bookings:expire-holds`, and `ops:sweep`; unsupported deployment targets must invoke `ops:sweep` from an authenticated external cron.
+- Admin approval of `pending_request` bookings is available only through server-protected `/api/admin/bookings/*` endpoints; approval must handle date conflicts explicitly.
+- Admin cancellation is available from `hold`, `pending_request`, and `confirmed` through the same protected API surface.
+- Refunds remain deferred and must not be inferred from payment status.

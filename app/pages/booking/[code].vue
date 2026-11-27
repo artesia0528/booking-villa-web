@@ -1,4 +1,7 @@
 <script setup lang="ts">
+import { usePaymentStatus } from '~/features/payments/composables/usePaymentStatus'
+import { usePageSeo } from '~/features/seo/composables/usePageSeo'
+
 const { t } = useI18n()
 const localePath = useLocalePath()
 const route = useRoute()
@@ -25,7 +28,12 @@ usePageSeo(
       </p>
       <div class="mt-10 grid gap-8 lg:grid-cols-2 lg:items-start">
         <BookingSummaryCard v-if="payment.booking.value" :booking="payment.booking.value" />
-        <EmptyState v-else :title="t('booking.notFound')" :description="payment.error.value" />
+        <ErrorState
+          v-else-if="payment.error.value"
+          :title="t('booking.notFound')"
+          :description="payment.error.value"
+        />
+        <EmptyState v-else :title="t('booking.notFound')" />
         <PaymentStatusCard
           v-if="payment.booking.value"
           :booking="payment.booking.value"

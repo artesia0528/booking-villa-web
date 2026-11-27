@@ -1,9 +1,15 @@
 import type { UserRole } from '../types'
 
-export function toUserRoles(value: unknown): UserRole[] {
-  if (Array.isArray(value)) {
-    return value.filter((item): item is UserRole => item === 'admin' || item === 'staff')
-  }
+function isRole(value: unknown): value is UserRole {
+  return value === 'admin' || value === 'staff'
+}
 
-  return value === 'admin' || value === 'staff' ? [value] : []
+export function toUserRoles(value: unknown): UserRole[] {
+  const values = Array.isArray(value)
+    ? value
+    : typeof value === 'string'
+      ? value.split(',')
+      : []
+
+  return values.map(item => typeof item === 'string' ? item.trim() : item).filter(isRole)
 }

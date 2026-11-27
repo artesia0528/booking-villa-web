@@ -6,6 +6,8 @@ describe('auth roles', () => {
   it('normalizes known roles only', () => {
     expect(toUserRoles(['admin', 'unknown', 'staff'])).toEqual(['admin', 'staff'])
     expect(toUserRoles('staff')).toEqual(['staff'])
+    expect(toUserRoles('admin,staff')).toEqual(['admin', 'staff'])
+    expect(toUserRoles(' admin , unknown ')).toEqual(['admin'])
     expect(toUserRoles(null)).toEqual([])
   })
 
@@ -17,5 +19,10 @@ describe('auth roles', () => {
   it('allows staff to edit villas but not delete them', () => {
     expect(roles.staff.authorize({ villa: ['update'] }).success).toBe(true)
     expect(roles.staff.authorize({ villa: ['delete'] }).success).toBe(false)
+  })
+
+  it('allows admin and staff to manage bookings', () => {
+    expect(roles.admin.authorize({ booking: ['read', 'update'] }).success).toBe(true)
+    expect(roles.staff.authorize({ booking: ['read', 'update'] }).success).toBe(true)
   })
 })

@@ -20,7 +20,7 @@ function urlEntry(location: string, alternates: string[]) {
 export default defineEventHandler(async (event) => {
   const siteUrl = String(useRuntimeConfig(event).public.siteUrl).replace(/\/$/, '')
   const villas = await listVillas('en')
-  const paths = ['', ...villas.map((villa) => `/villas/${villa.slug}`)]
+  const paths = ['', '/villas', ...villas.map((villa) => `/villas/${villa.slug}`)]
   const entries = locales.flatMap((locale) => paths.map((path) => {
     const alternates = locales.map((alternate) => `<xhtml:link rel="alternate" hreflang="${alternate}" href="${escapeXml(`${siteUrl}/${alternate}${path}`)}"/>`)
     return urlEntry(`${siteUrl}/${locale}${path}`, alternates)

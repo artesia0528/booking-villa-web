@@ -10,6 +10,8 @@ export type SeasonKind = 'dry' | 'rainy' | 'high' | 'peak' | 'special'
 export interface VillaImage {
   url: string
   alt: string | null
+  category: string
+  mediaType: 'image' | 'video'
   sortOrder: number
   isHero: boolean
 }
@@ -21,6 +23,7 @@ export interface VillaSummary {
   description: string | null
   locale: LocaleCode
   isPlaceholder: boolean
+  heroImage: { url: string, alt: string | null } | null
 }
 
 export interface VillaDetail extends VillaSummary {
@@ -141,3 +144,5 @@ export interface ExchangeRate {
   fetchedAt: string
   source: string
 }
+
+export * from './content'

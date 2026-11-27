@@ -32,4 +32,4 @@ Booking creation persists the calculated totals and line items with the booking.
 
 `POST /api/quotes` accepts `villaId`, `checkIn`, `checkOut`, `adults`, and `children`, and returns the canonical quote breakdown consumed by checkout, confirmation, and admin.
 
-Deploy these public endpoints behind proxy or platform rate limiting before launch; no application-level limiter is installed yet.
+Public quote, booking, checkout, and availability endpoints are limited per hashed client IP and route by `server/middleware/rate-limit.ts` using the shared `rate_limit_counters` table. Keep proxy or platform rate limiting as the outer layer before launch.

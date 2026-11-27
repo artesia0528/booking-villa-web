@@ -23,3 +23,17 @@ export async function requireRole(event: H3Event, role: UserRole) {
 
   return session
 }
+
+export async function requireBookingPermission(event: H3Event, action: 'read' | 'update') {
+  const session = await requireSession(event)
+  const result = await auth.api.userHasPermission({
+    headers: event.headers,
+    body: { permissions: { booking: [action] } }
+  })
+
+  if (!result.success) {
+    throw createError({ statusCode: 403, statusMessage: 'Forbidden' })
+  }
+
+  return session
+}

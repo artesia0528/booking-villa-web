@@ -1,4 +1,4 @@
-import { and, asc, eq, inArray } from 'drizzle-orm'
+import { and, asc, eq, inArray, isNull, or } from 'drizzle-orm'
 import type { LocaleCode } from '../../../shared/types'
 import { db } from '../../db'
 import { villaImages, villas, villaTranslations } from '../../db/schema'
@@ -41,11 +41,53 @@ export async function findTranslations(villaIds: string[], locale: LocaleCode) {
   ))
 }
 
+export async function findHeroImages(villaIds: string[]) {
+  if (villaIds.length === 0) {
+    return []
+  }
+
+  return db.select({
+    villaId: villaImages.villaId,
+    url: villaImages.url,
+    alt: villaImages.alt,
+    isHero: villaImages.isHero
+  }).from(villaImages).where(inArray(villaImages.villaId, villaIds)).orderBy(asc(villaImages.sortOrder))
+}
+
 export async function findImages(villaId: string) {
   return db.select({
     url: villaImages.url,
     alt: villaImages.alt,
+    category: villaImages.category,
+    mediaType: villaImages.mediaType,
     sortOrder: villaImages.sortOrder,
     isHero: villaImages.isHero
   }).from(villaImages).where(eq(villaImages.villaId, villaId)).orderBy(asc(villaImages.sortOrder))
+}
+
+export async function findGalleryItems(input: {
+  villaId?: string
+  category?: string
+  locale: LocaleCode
+}) {
+  return db.select({
+    id: villaImages.id,
+    villaId: villaImages.villaId,
+    villaSlug: villas.slug,
+    villaName: villas.name,
+    url: villaImages.url,
+    alt: villaImages.alt,
+    category: villaImages.category,
+    mediaType: villaImages.mediaType,
+    sortOrder: villaImages.sortOrder,
+    isHero: villaImages.isHero
+  }).from(villaImages)
+    .innerJoin(villas, eq(villaImages.villaId, villas.id))
+    .where(and(
+      eq(villas.active, true),
+      input.villaId ? eq(villaImages.villaId, input.villaId) : undefined,
+      input.category ? eq(villaImages.category, input.category) : undefined,
+      or(isNull(villaImages.locale), eq(villaImages.locale, input.locale), eq(villaImages.locale, 'en'))
+    ))
+    .orderBy(asc(villaImages.sortOrder))
 }

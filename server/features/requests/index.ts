@@ -1,0 +1,1 @@
+export { createContactRequest } from './service'
