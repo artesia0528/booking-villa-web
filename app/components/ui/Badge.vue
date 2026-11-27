@@ -8,9 +8,9 @@ const props = withDefaults(defineProps<{
 })
 
 const toneClasses = {
-  clay: 'bg-clay/15 text-clay-dark',
-  lagoon: 'bg-lagoon/15 text-lagoon',
-  palm: 'bg-palm/15 text-palm',
+  clay: 'bg-clay-dark text-sand',
+  lagoon: 'bg-lagoon text-sand',
+  palm: 'bg-palm/15 text-ink',
   dune: 'bg-dune text-ink'
 }
 </script>

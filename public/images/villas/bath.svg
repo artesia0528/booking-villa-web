@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1500" role="img" aria-label="Bathroom detail placeholder illustration">
+  <rect width="1200" height="1500" fill="#FAF6EF"/>
+  <rect x="180" y="180" width="840" height="1140" fill="#E8DFD0"/>
+  <path d="M320 560h560v520H320z" fill="#FAF6EF"/>
+  <path d="M320 760q280-120 560 0v320H320z" fill="#2F6F73" opacity=".45"/>
+  <path d="M600 560V320" stroke="#A8552F" stroke-width="18"/>
+  <path d="M520 320h160" stroke="#A8552F" stroke-width="18"/>
+  <path d="M220 1140q80-220 160 0z" fill="#6B7F5E"/>
+  <path d="M300 940v200" stroke="#6B7F5E" stroke-width="14"/>
+  <path d="M820 1140q80-220 160 0z" fill="#6B7F5E"/>
+  <path d="M900 940v200" stroke="#6B7F5E" stroke-width="14"/>
+</svg>

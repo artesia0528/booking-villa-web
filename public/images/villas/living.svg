@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1500" role="img" aria-label="Living room placeholder illustration">
+  <rect width="1200" height="1500" fill="#FAF6EF"/>
+  <path d="M180 180h840v820H180z" fill="#E8DFD0"/>
+  <path d="M330 240v640a270 270 0 0 1-270-270V510a270 270 0 0 1 270-270z" fill="#FAF6EF"/>
+  <path d="M870 240v640a270 270 0 0 0 270-270V510a270 270 0 0 0-270-270z" fill="#FAF6EF"/>
+  <path d="M300 1000h600v180H300z" fill="#2B2622" opacity=".16"/>
+  <path d="M340 940h520v120H340z" fill="#FAF6EF"/>
+  <path d="M360 940v120M840 940v120" stroke="#A8552F" stroke-width="16"/>
+  <circle cx="600" cy="1120" r="90" fill="#C2673F" opacity=".35"/>
+  <path d="M0 1260h1200v240H0z" fill="#E8DFD0"/>
+</svg>

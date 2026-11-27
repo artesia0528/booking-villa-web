@@ -10,6 +10,7 @@ export type SeasonKind = 'dry' | 'rainy' | 'high' | 'peak' | 'special'
 export interface VillaImage {
   url: string
   alt: string | null
+  caption: string | null
   category: string
   mediaType: 'image' | 'video'
   sortOrder: number
@@ -23,7 +24,7 @@ export interface VillaSummary {
   description: string | null
   locale: LocaleCode
   isPlaceholder: boolean
-  heroImage: { url: string, alt: string | null } | null
+  heroImage: { url: string, alt: string | null, caption: string | null } | null
 }
 
 export interface VillaDetail extends VillaSummary {
@@ -55,6 +56,8 @@ export interface PriceLine {
   labelKey: string
   kind: PriceLineKind
   amount: number
+  rateBps?: number
+  isPlaceholder?: boolean
 }
 
 export interface NightlyPrice {
@@ -146,3 +149,4 @@ export interface ExchangeRate {
 }
 
 export * from './content'
+export * from './public'

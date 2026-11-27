@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { ArrowRight } from '@lucide/vue'
 import type { BookingStatus } from '#shared/types'
 import type { AdminBookingSummary } from '#shared/types/admin'
 import { formatMoney } from '~/utils/format'
@@ -53,7 +54,11 @@ function shortCode(code: string) {
         <span class="block text-xs text-ink/70">{{ booking.guestEmail }}</span>
       </td>
       <td class="px-4 py-3 text-ink">{{ booking.villaName }}</td>
-      <td class="px-4 py-3 text-ink">{{ booking.checkIn }} → {{ booking.checkOut }}</td>
+      <td class="px-4 py-3 text-ink">
+        {{ booking.checkIn }}
+        <ArrowRight class="mx-1 inline size-3.5 align-[-0.2em] text-ink/70" aria-hidden="true" />
+        {{ booking.checkOut }}
+      </td>
       <td class="px-4 py-3"><SourceBadge :source="booking.source" /></td>
       <td class="px-4 py-3"><Badge :tone="tone(booking.status)">{{ t(`booking.${booking.status}`) }}</Badge></td>
       <td class="px-4 py-3 tabular-nums text-ink">{{ formatMoney(booking.totalIdr) }}</td>

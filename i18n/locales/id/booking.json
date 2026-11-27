@@ -1,0 +1,67 @@
+{
+  "booking": {
+    "title": "Pemesanan Anda",
+    "intro": "Tanggal Anda ditahan selama pembayaran diselesaikan.",
+    "reference": "Referensi pemesanan",
+    "statusLabel": "Status pemesanan",
+    "paymentTitle": "Pembayaran",
+    "paymentIntro": "Bayar dengan aman melalui checkout hosted untuk mengonfirmasi menginap.",
+    "confirmed": "Dikonfirmasi",
+    "hold": "Ditahan untuk pembayaran",
+    "pending_request": "Permintaan menunggu",
+    "cancelled": "Dibatalkan",
+    "expired": "Kedaluwarsa",
+    "pending": "Menunggu pembayaran",
+    "paid": "Dibayar",
+    "failed": "Pembayaran gagal",
+    "refunded": "Dikembalikan",
+    "returnSuccess": "Anda kembali dari checkout. Status pembayaran diperbarui di sini setelah Xendit mengonfirmasi.",
+    "returnCancel": "Checkout dibatalkan. Hold Anda tetap aktif hingga kedaluwarsa.",
+    "expiresAt": "Hold kedaluwarsa",
+    "paymentPendingNote": "Halaman diperbarui otomatis selama pembayaran menunggu.",
+    "paymentPaidNote": "Pembayaran diterima. Pemesanan dikonfirmasi.",
+    "paymentFailedNote": "Pembayaran tidak selesai. Anda dapat memulai checkout baru selama hold masih aktif.",
+    "notFound": "Kami tidak menemukan pemesanan ini.",
+    "nights": "Malam",
+    "guests": "Tamu",
+    "checkout": {
+      "title": "Checkout",
+      "intro": "Alur checkout sedang disiapkan.",
+      "placeholder": "Checkout pemesanan langsung akan diimplementasikan setelah logika pemesanan disetujui. Tidak ada pembayaran di halaman ini."
+    },
+    "status": {
+      "title": "Status pemesanan",
+      "intro": "Pencarian dan status pemesanan akan tersedia setelah checkout diimplementasikan.",
+      "placeholder": "Ini adalah stub rute. Tidak ada data pemesanan yang dimuat dan tidak ada pembayaran yang diproses."
+    }
+  },
+  "availability": {
+    "available": "Tanggal ini tersedia.",
+    "unavailable": "Tanggal ini tidak tersedia. Coba rentang lain.",
+    "quoteNeeded": "Pilih tanggal yang valid untuk melihat harga."
+  },
+  "pricing": {
+    "baseNight": "Malam dasar",
+    "season": "Penyesuaian musim",
+    "specialDay": "Penyesuaian hari khusus",
+    "weekend": "Penyesuaian akhir pekan",
+    "extraGuest": "Tamu tambahan",
+    "fee": "Biaya",
+    "discount": "Diskon lama menginap",
+    "tax": "Pajak",
+    "cleaningFee": "Biaya kebersihan",
+    "serviceFee": "Biaya layanan"
+  },
+  "source": {
+    "website": "Situs web",
+    "whatsapp": "WhatsApp",
+    "booking_com": "Booking.com"
+  },
+  "season": {
+    "dry": "Musim kemarau",
+    "rainy": "Musim hujan",
+    "high": "Musim ramai",
+    "peak": "Musim puncak",
+    "special": "Hari khusus"
+  }
+}

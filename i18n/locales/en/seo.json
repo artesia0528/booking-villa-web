@@ -1,0 +1,26 @@
+{
+  "seo": {
+    "homeTitle": "Direct beachfront villa booking in Bali",
+    "homeDescription": "Browse villas and request a direct booking with transparent placeholder pricing.",
+    "villasTitle": "Villas",
+    "villasDescription": "Browse the villa collection and request a direct stay with transparent pricing.",
+    "villaTitle": "Villa details",
+    "villaDescription": "Check availability, pricing, and book directly with the villa.",
+    "bookingTitle": "Booking and payment",
+    "bookingDescription": "Review your booking and complete secure hosted payment."
+  },
+  "galleryTitle": "Gallery",
+  "galleryDescription": "Explore the villa spaces and details.",
+  "facilitiesTitle": "Facilities",
+  "facilitiesDescription": "Facilities and services at the villa.",
+  "locationTitle": "Location",
+  "locationDescription": "Location and area details for the villa.",
+  "aboutTitle": "About",
+  "aboutDescription": "About the villa and the host.",
+  "contactTitle": "Contact",
+  "contactDescription": "Ask the villa host a question or request a stay.",
+  "faqTitle": "FAQ",
+  "faqDescription": "Answers to common questions about staying at the villa.",
+  "termsTitle": "Terms",
+  "privacyTitle": "Privacy"
+}

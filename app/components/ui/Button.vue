@@ -5,18 +5,21 @@ import { cn } from '~/utils/cn'
 defineOptions({ inheritAttrs: false })
 
 const buttonVariants = cva(
-  'inline-flex min-h-11 items-center justify-center rounded-md px-5 text-sm font-semibold transition-colors disabled:pointer-events-none disabled:opacity-50',
+  'inline-flex min-h-11 items-center justify-center rounded-full px-5 text-[0.9375rem] font-medium transition-colors disabled:pointer-events-none disabled:opacity-50',
   {
     variants: {
       variant: {
+        direct: 'bg-clay-dark text-sand hover:bg-clay',
+        whatsapp: 'border-[1.5px] border-lagoon text-lagoon hover:bg-lagoon hover:text-sand',
+        external: 'text-lagoon underline-offset-4 hover:underline',
         primary: 'bg-clay-dark text-sand hover:bg-clay',
-        secondary: 'border border-lagoon text-lagoon hover:bg-lagoon hover:text-sand',
+        secondary: 'border-[1.5px] border-lagoon text-lagoon hover:bg-lagoon hover:text-sand',
         text: 'text-lagoon underline-offset-4 hover:underline'
       },
       size: {
-        default: 'h-11',
+        default: 'h-12',
         compact: 'h-11 px-4',
-        large: 'h-12 px-6'
+        large: 'h-14 px-7'
       }
     },
     defaultVariants: {

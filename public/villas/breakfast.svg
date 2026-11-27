@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1500" role="img" aria-label="Breakfast placeholder illustration">
+  <rect width="1200" height="1500" fill="#FAF6EF"/>
+  <circle cx="600" cy="760" r="470" fill="#E8DFD0"/>
+  <circle cx="600" cy="760" r="360" fill="#FAF6EF"/>
+  <circle cx="600" cy="760" r="70" fill="#C2673F" opacity=".45"/>
+  <circle cx="470" cy="700" r="90" fill="#6B7F5E" opacity=".5"/>
+  <circle cx="730" cy="830" r="90" fill="#A8552F" opacity=".42"/>
+  <path d="M540 700v-150M660 830v-150" stroke="#2F6F73" stroke-width="18"/>
+  <circle cx="380" cy="920" r="95" fill="#FAF6EF" stroke="#A8552F" stroke-width="18"/>
+  <circle cx="820" cy="600" r="95" fill="#FAF6EF" stroke="#A8552F" stroke-width="18"/>
+</svg>

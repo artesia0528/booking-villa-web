@@ -46,7 +46,7 @@ watch(request.quote, (value) => emit('quote', value), { immediate: true })
             v-model="request.notes.value"
             rows="3"
             maxlength="1000"
-            class="min-h-11 w-full rounded-md border border-dune bg-sand px-3 py-2 text-sm text-ink placeholder:text-ink/60 focus-visible:ring-2 focus-visible:ring-lagoon"
+            class="min-h-11 w-full rounded-md border border-dune bg-sand px-3 py-2 text-sm text-ink placeholder:text-ink/70 focus-visible:ring-2 focus-visible:ring-lagoon"
           />
         </div>
         <Button type="submit" :disabled="!request.canSubmit.value" class="w-full">

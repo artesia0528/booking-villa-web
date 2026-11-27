@@ -30,7 +30,8 @@ function toPage(row: PageRow): ContentPage {
     body: row.body,
     seoTitle: row.seoTitle,
     seoDescription: row.seoDescription,
-    ogImageUrl: row.ogImageUrl
+    ogImageUrl: row.ogImageUrl,
+    heroImageUrl: row.heroImageUrl
   }
 }
 

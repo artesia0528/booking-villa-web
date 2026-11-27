@@ -11,7 +11,8 @@ export async function findContentPages(slug: string, locale: LocaleCode) {
     body: contentPages.body,
     seoTitle: contentPages.seoTitle,
     seoDescription: contentPages.seoDescription,
-    ogImageUrl: contentPages.ogImageUrl
+    ogImageUrl: contentPages.ogImageUrl,
+    heroImageUrl: contentPages.heroImageUrl
   }).from(contentPages).where(and(
     eq(contentPages.slug, slug),
     inArray(contentPages.locale, [locale, 'en']),

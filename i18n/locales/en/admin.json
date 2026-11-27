@@ -1,0 +1,34 @@
+{
+  "auth": {
+    "loginTitle": "Admin sign in",
+    "email": "Email address",
+    "password": "Password",
+    "signIn": "Sign in",
+    "signingIn": "Signing in",
+    "failed": "Could not sign in. Check your email and password.",
+    "welcome": "Signed in as",
+    "signOut": "Sign out",
+    "redirecting": "Opening admin"
+  },
+  "admin": {
+    "title": "Bookings",
+    "bookings": "bookings",
+    "all": "All",
+    "guest": "Guest",
+    "villa": "Villa",
+    "dates": "Dates",
+    "source": "Source",
+    "status": "Status",
+    "actions": "Actions",
+    "confirm": "Approve",
+    "cancel": "Cancel",
+    "cancelQuestion": "Cancel this booking?",
+    "back": "Back to bookings",
+    "detailTitle": "Booking detail",
+    "breakdown": "Price snapshot",
+    "emptyDetail": "Select a booking to see its details.",
+    "noBookings": "No bookings match these filters.",
+    "previous": "Previous",
+    "next": "Next"
+  }
+}

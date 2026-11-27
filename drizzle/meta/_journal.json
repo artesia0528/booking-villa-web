@@ -43,6 +43,13 @@
       "when": 1795710225991,
       "tag": "0005_smooth_ultimatum",
       "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "7",
+      "when": 1795763285630,
+      "tag": "0006_sudden_rick_jones",
+      "breakpoints": true
     }
   ]
 }

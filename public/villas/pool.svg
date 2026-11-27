@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1500" role="img" aria-label="Pool placeholder illustration">
+  <rect width="1200" height="1500" fill="#FAF6EF"/>
+  <rect y="0" width="1200" height="620" fill="#E8DFD0"/>
+  <path d="M0 620h1200v520H0z" fill="#2F6F73" opacity=".78"/>
+  <path d="M0 900q150-60 300 0t300 0 300 0 300 0" fill="none" stroke="#FAF6EF" stroke-width="14" opacity=".55"/>
+  <path d="M0 1040q150-60 300 0t300 0 300 0 300 0" fill="none" stroke="#FAF6EF" stroke-width="14" opacity=".34"/>
+  <path d="M160 520h300l-40 100H200z" fill="#FAF6EF"/>
+  <path d="M740 520h300l-40 100H780z" fill="#FAF6EF"/>
+  <path d="M310 520v100M890 520v100" stroke="#A8552F" stroke-width="12"/>
+  <path d="M600 250v380" stroke="#6B7F5E" stroke-width="20"/>
+  <path d="M420 280q180-110 360 0z" fill="#6B7F5E"/>
+</svg>

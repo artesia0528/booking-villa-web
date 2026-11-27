@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { ChevronRight } from '@lucide/vue'
 import type { Quote, VillaDetail } from '#shared/types'
 import { usePageSeo } from '~/features/seo/composables/usePageSeo'
 
@@ -12,10 +13,9 @@ const { data: villa, error, pending } = await useFetch<VillaDetail>(() => `/api/
   query: computed(() => ({ locale: String(locale.value) }))
 })
 const hero = computed(() => villa.value?.heroImage ?? null)
-const siteUrl = String(config.public.siteUrl).replace(/\/$/, '')
-const pageUrl = computed(() => `${siteUrl}${route.path}`)
+const siteUrl = String(config.public.siteUrl).replace(/\/$/, ''), pageUrl = computed(() => `${siteUrl}${route.path}`)
 const imageUrl = computed(() => {
-  const url = hero.value?.url ?? '/images/placeholder-villa.svg'
+  const url = hero.value?.url ?? '/images/villas/exterior.svg'
   return url.startsWith('http') ? url : `${siteUrl}${url}`
 })
 usePageSeo(
@@ -59,11 +59,11 @@ const faqItems = computed(() => [
 <template>
   <main class="bg-sand pb-32">
     <AppSection compact>
-      <nav class="flex flex-wrap items-center gap-2 text-xs font-semibold text-ink/60" :aria-label="t('hub.breadcrumb')">
-        <NuxtLink :to="localePath('/')" class="min-h-8 hover:text-clay-dark">{{ t('nav.home') }}</NuxtLink>
-        <span aria-hidden="true">/</span>
-        <NuxtLink :to="localePath('/villas')" class="min-h-8 hover:text-clay-dark">{{ t('nav.villas') }}</NuxtLink>
-        <span aria-hidden="true">/</span>
+      <nav class="flex flex-wrap items-center gap-2 text-xs font-semibold text-ink/70" :aria-label="t('hub.breadcrumb')">
+        <NuxtLink :to="localePath('/')" class="inline-flex min-h-11 items-center hover:text-clay-dark">{{ t('nav.home') }}</NuxtLink>
+        <ChevronRight class="size-3" aria-hidden="true" />
+        <NuxtLink :to="localePath('/villas')" class="inline-flex min-h-11 items-center hover:text-clay-dark">{{ t('nav.villas') }}</NuxtLink>
+        <ChevronRight class="size-3" aria-hidden="true" />
         <span class="text-ink">{{ villa?.name ?? t('app.name') }}</span>
       </nav>
 
@@ -72,12 +72,13 @@ const faqItems = computed(() => [
       <EmptyState v-else-if="!villa" class="mt-8" :title="t('booking.notFound')" />
       <div v-else class="mt-8 grid gap-12 lg:grid-cols-[.9fr_1.1fr] lg:items-center">
         <ArchImage
-          :src="hero?.url ?? '/images/placeholder-villa.svg'"
+          :src="hero?.url ?? '/images/villas/exterior.svg'"
           :alt="hero?.alt ?? t('placeholder.image')"
           :height="1000"
-          :sizes="'(min-width: 1024px) 40vw, 100vw'"
+          sizes="100vw lg:40vw"
           priority
         />
+        <p v-if="hero?.caption" class="mt-3 text-xs text-ink/70">{{ hero.caption }}</p>
         <div>
           <div class="flex flex-wrap items-center gap-3">
             <h1 class="font-display text-5xl leading-tight text-ink sm:text-6xl">{{ villa.name }}</h1>
@@ -98,7 +99,7 @@ const faqItems = computed(() => [
             </a>
           </div>
           <nav class="mt-10 flex flex-wrap gap-x-6 gap-y-2 border-t border-dune pt-5" :aria-label="t('hub.anchorLabel')">
-            <a v-for="item in anchors" :key="item.href" :href="item.href" class="min-h-8 text-sm font-semibold text-ink/70 hover:text-clay-dark">
+            <a v-for="item in anchors" :key="item.href" :href="item.href" class="inline-flex min-h-11 items-center text-sm font-semibold text-ink/70 hover:text-clay-dark">
               {{ item.label }}
             </a>
           </nav>

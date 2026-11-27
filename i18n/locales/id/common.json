@@ -1,0 +1,103 @@
+{
+  "app": {
+    "name": "Pemesanan Villa",
+    "tagline": "Pemesanan langsung"
+  },
+  "nav": {
+    "home": "Beranda",
+    "villas": "Villa",
+    "admin": "Admin",
+    "menu": "Menu",
+    "close": "Tutup",
+    "primary": "Navigasi utama",
+    "mobile": "Navigasi seluler",
+    "footer": "Navigasi footer",
+    "gallery": "Galeri",
+    "facilities": "Fasilitas",
+    "location": "Lokasi",
+    "about": "Tentang",
+    "contact": "Kontak",
+    "faq": "FAQ",
+    "skip": "Lewati ke konten"
+  },
+  "cta": {
+    "bookDirect": "Pesan Langsung",
+    "askWhatsApp": "Tanya via WhatsApp",
+    "viewBookingCom": "Lihat di Booking.com",
+    "viewVilla": "Lihat villa",
+    "payNow": "Bayar sekarang",
+    "backHome": "Kembali ke beranda",
+    "viewDetails": "Lihat detail",
+    "bookThisVilla": "Pesan villa ini"
+  },
+  "footer": {
+    "note": "Pemesanan langsung dengan villa. Detail kontak dan halaman legal ditambahkan sebelum peluncuran.",
+    "explore": "Jelajahi",
+    "stay": "Menginap",
+    "preview": "Pratinjau sebelum peluncuran. Detail properti dan foto sedang diselesaikan.",
+    "contact": "Kontak",
+    "legal": "Legal",
+    "rights": "Seluruh hak dilindungi."
+  },
+  "form": {
+    "checkIn": "Check-in",
+    "checkOut": "Check-out",
+    "adults": "Dewasa",
+    "children": "Anak",
+    "currency": "Mata uang",
+    "language": "Bahasa",
+    "startDate": "Tanggal mulai",
+    "endDate": "Tanggal selesai",
+    "total": "Total",
+    "guestName": "Nama lengkap",
+    "guestEmail": "Alamat email",
+    "guestPhone": "Telepon atau WhatsApp",
+    "notes": "Ada yang perlu kami tahu?",
+    "requestQuote": "Periksa tanggal dan harga",
+    "creating": "Membuat hold",
+    "checking": "Memeriksa tanggal",
+    "guests": "Tamu",
+    "search": "Cari",
+    "clear": "Hapus",
+    "apply": "Terapkan",
+    "checkAvailability": "Periksa ketersediaan",
+    "today": "Hari ini",
+    "blocked": "Tidak tersedia",
+    "minNights": "Menginap minimal: {count} malam",
+    "selectDates": "Pilih tanggal",
+    "nights": "{count} malam",
+    "previousMonth": "Bulan sebelumnya",
+    "nextMonth": "Bulan berikutnya"
+  },
+  "state": {
+    "loading": "Memuat",
+    "notFound": "Halaman tidak ditemukan",
+    "noAvailability": "Tidak ada pilihan menginap untuk tanggal ini."
+  },
+  "empty": {
+    "default": "Belum ada yang ditampilkan"
+  },
+  "error": {
+    "generic": "Terjadi kesalahan. Silakan coba lagi.",
+    "retry": "Coba lagi"
+  },
+  "placeholder": {
+    "label": "Placeholder",
+    "image": "Gambar placeholder",
+    "pricing": "Harga placeholder belum terverifikasi",
+    "content": "Konten placeholder menunggu detail terverifikasi.",
+    "tax": "Pajak placeholder",
+    "map": "Placeholder peta menunggu lokasi terverifikasi",
+    "review": "Ulasan tamu akan tampil setelah terverifikasi.",
+    "fee": "Biaya placeholder",
+    "rate": "Tarif placeholder"
+  },
+  "currency": {
+    "IDR": "Rupiah Indonesia",
+    "USD": "Dolar AS",
+    "EUR": "Euro",
+    "AUD": "Dolar Australia",
+    "estimateNote": "Harga hasil konversi adalah estimasi statis. Pembayaran dilakukan dalam IDR.",
+    "chargedNote": "Ditagih dalam IDR"
+  }
+}

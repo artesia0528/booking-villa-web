@@ -10,6 +10,11 @@
   --color-dune: #E8DFD0;
   --font-display: "Cormorant Garamond", Georgia, serif;
   --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --radius-sm: 4px;
+  --radius-md: 4px;
+  --radius-lg: 12px;
+  --radius-xl: 12px;
+  --shadow-soft: 0 12px 32px rgb(43 38 34 / 0.08);
 }
 
 :root {
@@ -24,9 +29,9 @@
   --secondary: var(--color-lagoon);
   --secondary-foreground: var(--color-sand);
   --muted: var(--color-dune);
-  --muted-foreground: var(--color-ink);
+  --muted-foreground: color-mix(in srgb, var(--color-ink) 70%, transparent);
   --accent: var(--color-clay);
-  --accent-foreground: var(--color-sand);
+  --accent-foreground: var(--color-ink);
   --destructive: var(--color-clay-dark);
   --destructive-foreground: var(--color-sand);
   --border: var(--color-dune);

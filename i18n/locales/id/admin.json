@@ -1,0 +1,34 @@
+{
+  "auth": {
+    "loginTitle": "Masuk admin",
+    "email": "Alamat email",
+    "password": "Kata sandi",
+    "signIn": "Masuk",
+    "signingIn": "Memasukkan",
+    "failed": "Tidak dapat masuk. Periksa email dan kata sandi.",
+    "welcome": "Masuk sebagai",
+    "signOut": "Keluar",
+    "redirecting": "Membuka admin"
+  },
+  "admin": {
+    "title": "Pemesanan",
+    "bookings": "pemesanan",
+    "all": "Semua",
+    "guest": "Tamu",
+    "villa": "Villa",
+    "dates": "Tanggal",
+    "source": "Sumber",
+    "status": "Status",
+    "actions": "Aksi",
+    "confirm": "Setujui",
+    "cancel": "Batalkan",
+    "cancelQuestion": "Batalkan pemesanan ini?",
+    "back": "Kembali ke pemesanan",
+    "detailTitle": "Detail pemesanan",
+    "breakdown": "Rincian harga",
+    "emptyDetail": "Pilih pemesanan untuk melihat detailnya.",
+    "noBookings": "Tidak ada pemesanan yang cocok.",
+    "previous": "Sebelumnya",
+    "next": "Berikutnya"
+  }
+}

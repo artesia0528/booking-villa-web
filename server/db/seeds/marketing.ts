@@ -1,7 +1,12 @@
+import { readFile } from 'node:fs/promises'
+import { resolve } from 'node:path'
+import { eq } from 'drizzle-orm'
 import type { PostgresJsDatabase } from 'drizzle-orm/postgres-js'
+import { createStorageProvider, type StorageProvider } from '../../providers/storage'
 import * as schema from '../schema'
 
 type Database = PostgresJsDatabase<typeof schema>
+const assetDir = resolve(process.cwd(), 'public/images/villas')
 
 const pages = [
   ['home', 'Home', 'Beranda', 'Placeholder home copy. Replace with verified brand story before launch.', 'Placeholder copy beranda. Ganti dengan cerita brand terverifikasi sebelum peluncuran.'],
@@ -28,34 +33,66 @@ const blocks = [
   ['privacy', 'data', 'policy', 'Guest data', 'Data tamu', 'Placeholder privacy clause.', 'Placeholder klausul privasi.']
 ] as const
 
-const gallery = [
-  ['villa', 'Placeholder villa exterior', 'Placeholder eksterior villa', true],
-  ['gallery', 'Placeholder villa interior', 'Placeholder interior villa', false],
-  ['gallery', 'Placeholder bedroom', 'Placeholder kamar tidur', false],
-  ['facilities', 'Placeholder pool', 'Placeholder kolam renang', false],
-  ['location', 'Placeholder beach access', 'Placeholder akses pantai', false]
+const media = [
+  ['exterior.svg', 'Villa exterior placeholder / Placeholder eksterior vila', 'Placeholder illustration of villa exterior / Ilustrasi placeholder eksterior vila', 'villa', true],
+  ['pool.svg', 'Pool placeholder / Placeholder kolam', 'Placeholder illustration of pool and sun deck / Ilustrasi placeholder kolam dan dek matahari', 'facilities', false],
+  ['living.svg', 'Living area placeholder / Placeholder ruang keluarga', 'Placeholder illustration of living area / Ilustrasi placeholder ruang keluarga', 'villa', false],
+  ['bedroom.svg', 'Bedroom placeholder / Placeholder kamar tidur', 'Placeholder illustration of bedroom / Ilustrasi placeholder kamar tidur', 'villa', false],
+  ['breakfast.svg', 'Breakfast placeholder / Placeholder sarapan', 'Placeholder illustration of breakfast / Ilustrasi placeholder sarapan', 'villa', false],
+  ['bath.svg', 'Bathroom detail placeholder / Placeholder detail kamar mandi', 'Placeholder illustration of bathroom detail / Ilustrasi placeholder detail kamar mandi', 'facilities', false]
 ] as const
 
-export async function seedMarketing(db: Database, villaId: string) {
-  await db.insert(schema.contentPages).values(pages.flatMap(([slug, enTitle, idTitle, enBody, idBody]) => [
-    { slug, locale: 'en' as const, title: enTitle, body: enBody, published: true },
-    { slug, locale: 'id' as const, title: idTitle, body: idBody, published: true }
-  ])).onConflictDoNothing()
+async function storeAsset(provider: StorageProvider, file: string, key: string, contentType: string) {
+  const data = await readFile(resolve(assetDir, file))
+  return provider.put({ key, data, contentType })
+}
 
+async function seedPages(db: Database, heroImageUrl: string, ogImageUrl: string) {
+  await db.insert(schema.contentPages).values(pages.flatMap(([
+    slug, enTitle, idTitle, enBody, idBody
+  ]) => [
+    { slug, locale: 'en' as const, title: enTitle, body: enBody, heroImageUrl, ogImageUrl, published: true },
+    { slug, locale: 'id' as const, title: idTitle, body: idBody, heroImageUrl, ogImageUrl, published: true }
+  ])).onConflictDoUpdate({
+    target: [schema.contentPages.slug, schema.contentPages.locale],
+    set: { heroImageUrl, ogImageUrl }
+  })
+}
+
+async function seedBlocks(db: Database) {
   await db.insert(schema.contentBlocks).values(blocks.flatMap(([
     pageSlug, key, kind, enTitle, idTitle, enBody, idBody
   ], index) => [
     { pageSlug, key, kind, locale: 'en' as const, title: enTitle, body: enBody, sortOrder: index + 1, published: true },
     { pageSlug, key, kind, locale: 'id' as const, title: idTitle, body: idBody, sortOrder: index + 1, published: true }
   ])).onConflictDoNothing()
+}
 
-  await db.insert(schema.villaImages).values(gallery.map(([category, enAlt, idAlt, isHero], index) => ({
-    villaId,
-    url: '/images/placeholder-villa.svg',
-    alt: `${enAlt} / ${idAlt}`,
-    category,
-    mediaType: 'image' as const,
-    sortOrder: index + 1,
-    isHero
-  }))).onConflictDoNothing()
+async function seedMedia(db: Database, villaId: string, provider: StorageProvider) {
+  for (const [index, [file, alt, caption, category, isHero]] of media.entries()) {
+    const stored = await storeAsset(provider, file, `villas/${file}`, 'image/svg+xml')
+    await db.insert(schema.villaImages).values({
+      villaId,
+      url: stored.url,
+      alt,
+      caption,
+      category,
+      locale: null,
+      mediaType: 'image',
+      sortOrder: index + 1,
+      isHero
+    }).onConflictDoUpdate({
+      target: [schema.villaImages.villaId, schema.villaImages.url],
+      set: { alt, caption, category, sortOrder: index + 1, isHero }
+    })
+  }
+}
+
+export async function seedMarketing(db: Database, villaId: string, provider = createStorageProvider()) {
+  const hero = await storeAsset(provider, 'exterior.svg', 'villas/exterior.svg', 'image/svg+xml')
+  const og = await storeAsset(provider, '../og-default.png', 'images/og-default.png', 'image/png')
+  await seedPages(db, hero.url, og.url)
+  await seedBlocks(db)
+  await db.update(schema.villaImages).set({ isHero: false }).where(eq(schema.villaImages.villaId, villaId))
+  await seedMedia(db, villaId, provider)
 }

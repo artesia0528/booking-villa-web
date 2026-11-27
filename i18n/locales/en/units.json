@@ -1,0 +1,98 @@
+{
+  "villas": {
+    "eyebrow": "The collection",
+    "title": "Find your villa",
+    "intro": "Browse the villas, then open a stay to check dates, pricing, and direct booking.",
+    "browseCollection": "Explore the collection",
+    "collectionTitle": "Places to stay",
+    "collectionIntro": "Compare the spaces, then open a villa to check dates and booking details.",
+    "collectionCount": "{count} stays",
+    "emptyTitle": "The collection is being prepared",
+    "emptyIntro": "Ask the host about upcoming stays and availability.",
+    "closingTitle": "Need help choosing?",
+    "closing": "Need a detail confirmed before you book? Ask the host directly."
+  },
+  "hub": {
+    "breadcrumb": "Breadcrumb",
+    "anchorLabel": "Villa sections",
+    "galleryTitle": "Gallery",
+    "galleryIntro": "Photo captions and property imagery will be replaced with verified media before launch.",
+    "galleryLabel": "Villa photo carousel",
+    "galleryPrevious": "Previous photo",
+    "galleryNext": "Next photo",
+    "aboutTitle": "About this villa",
+    "locationTitle": "Location",
+    "locationIntro": "Verified directions and nearby distances will be added before launch.",
+    "facilitiesTitle": "Facilities",
+    "facility1Title": "Pool",
+    "facility1Body": "Pool details will be confirmed with the owner.",
+    "facility2Title": "Wi-Fi",
+    "facility2Body": "Coverage and access details will be confirmed with the owner.",
+    "facility3Title": "Kitchen",
+    "facility3Body": "Kitchen facilities will be confirmed with the owner.",
+    "faqTitle": "Good to know",
+    "bookingTitle": "Check your dates",
+    "bookingIntro": "Request a direct booking with a live server-calculated quote. Payment is completed in the next step."
+  },
+  "facts": {
+    "guests": "{count} guests",
+    "bedrooms": "{count} bedrooms",
+    "bathrooms": "{count} bathrooms",
+    "from": "From",
+    "perNight": "/ night",
+    "upTo": "Up to {count} guests"
+  },
+  "booking": {
+    "checkDates": "Check your dates",
+    "chooseDates": "Choose your dates",
+    "available": "These dates are available.",
+    "notAvailable": "These dates are not available.",
+    "minNights": "Minimum stay is {count} nights.",
+    "quotePlaceholder": "Placeholder quote pending verified rates."
+  },
+  "amenities": {
+    "pool": "Private pool [PLACEHOLDER]",
+    "wifi": "Wi-Fi [PLACEHOLDER]",
+    "kitchen": "Kitchen [PLACEHOLDER]",
+    "airConditioning": "Air conditioning [PLACEHOLDER]",
+    "parking": "Parking [PLACEHOLDER]",
+    "breakfast": "Breakfast [PLACEHOLDER]",
+    "housekeeping": "Housekeeping [PLACEHOLDER]"
+  },
+  "reviews": {
+    "title": "Guest reviews",
+    "placeholderTitle": "Reviews pending verification",
+    "placeholderBody": "Verified guest reviews will be added before launch. No ratings or testimonials are shown until then.",
+    "quotePlaceholder": "[PLACEHOLDER] Verified guest review pending."
+  },
+  "mock": {
+    "main": {
+      "name": "Beachfront Main Villa",
+      "summary": "Beachfront villa with a calm, open living space. [PLACEHOLDER]",
+      "description": "A quiet base for slow mornings and long dinners. [PLACEHOLDER] Layout, views and amenities are pending owner confirmation."
+    },
+    "garden": {
+      "name": "Garden Suite",
+      "summary": "Garden-facing suite for a slower, shaded stay. [PLACEHOLDER]",
+      "description": "A garden-facing stay with room to unwind. [PLACEHOLDER] Room details and views are pending owner confirmation."
+    },
+    "poolside": {
+      "name": "Poolside Suite",
+      "summary": "Poolside suite with an easy indoor-outdoor rhythm. [PLACEHOLDER]",
+      "description": "An easy poolside base for a small group. [PLACEHOLDER] Pool access and room details are pending owner confirmation."
+    }
+  },
+  "villa": {
+    "area": "[PLACEHOLDER] Bali area",
+    "description": "A quiet coastal villa for a small group. [PLACEHOLDER] Property details and location are pending verification.",
+    "address": "[PLACEHOLDER] Full address pending verification"
+  },
+  "photos": {
+    "exterior": "Placeholder exterior photo of the villa",
+    "living": "Placeholder living space photo",
+    "bedroom": "Placeholder bedroom photo",
+    "pool": "Placeholder pool photo",
+    "bath": "Placeholder bathroom photo",
+    "breakfast": "Placeholder breakfast photo"
+  }
+}

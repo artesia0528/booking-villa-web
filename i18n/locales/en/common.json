@@ -1,0 +1,103 @@
+{
+  "app": {
+    "name": "Villa Booking",
+    "tagline": "Direct booking"
+  },
+  "nav": {
+    "home": "Home",
+    "villas": "Villas",
+    "admin": "Admin",
+    "menu": "Menu",
+    "close": "Close",
+    "primary": "Primary navigation",
+    "mobile": "Mobile navigation",
+    "footer": "Footer navigation",
+    "gallery": "Gallery",
+    "facilities": "Facilities",
+    "location": "Location",
+    "about": "About",
+    "contact": "Contact",
+    "faq": "FAQ",
+    "skip": "Skip to content"
+  },
+  "cta": {
+    "bookDirect": "Book Direct",
+    "askWhatsApp": "Ask via WhatsApp",
+    "viewBookingCom": "View on Booking.com",
+    "viewVilla": "View villa",
+    "payNow": "Pay now",
+    "backHome": "Back to home",
+    "viewDetails": "View details",
+    "bookThisVilla": "Book this villa"
+  },
+  "footer": {
+    "note": "Direct booking with the villa. Verified contact details and legal pages are added before launch.",
+    "explore": "Explore",
+    "stay": "Your stay",
+    "preview": "Pre-launch preview. Property details and photography are being finalized.",
+    "contact": "Contact",
+    "legal": "Legal",
+    "rights": "All rights reserved."
+  },
+  "form": {
+    "checkIn": "Check-in",
+    "checkOut": "Check-out",
+    "adults": "Adults",
+    "children": "Children",
+    "currency": "Currency",
+    "language": "Language",
+    "startDate": "Start date",
+    "endDate": "End date",
+    "total": "Total",
+    "guestName": "Full name",
+    "guestEmail": "Email address",
+    "guestPhone": "Phone or WhatsApp",
+    "notes": "Anything we should know?",
+    "requestQuote": "Check dates and price",
+    "creating": "Creating your hold",
+    "checking": "Checking dates",
+    "guests": "Guests",
+    "search": "Search",
+    "clear": "Clear",
+    "apply": "Apply",
+    "checkAvailability": "Check availability",
+    "today": "Today",
+    "blocked": "Unavailable",
+    "minNights": "Minimum stay: {count} nights",
+    "selectDates": "Select dates",
+    "nights": "{count} nights",
+    "previousMonth": "Previous month",
+    "nextMonth": "Next month"
+  },
+  "state": {
+    "loading": "Loading",
+    "notFound": "Page not found",
+    "noAvailability": "No stays are available for these dates."
+  },
+  "empty": {
+    "default": "Nothing to show yet"
+  },
+  "error": {
+    "generic": "Something went wrong. Please try again.",
+    "retry": "Try again"
+  },
+  "placeholder": {
+    "label": "Placeholder",
+    "image": "Placeholder image",
+    "pricing": "Unverified placeholder pricing",
+    "content": "Placeholder content pending verified details.",
+    "tax": "Placeholder tax",
+    "map": "Map placeholder pending verified location",
+    "review": "Guest reviews will appear here once verified.",
+    "fee": "Placeholder fee",
+    "rate": "Placeholder rate"
+  },
+  "currency": {
+    "IDR": "Indonesian rupiah",
+    "USD": "US dollar",
+    "EUR": "Euro",
+    "AUD": "Australian dollar",
+    "estimateNote": "Converted prices are static estimates. Payment is charged in IDR.",
+    "chargedNote": "Charged in IDR"
+  }
+}

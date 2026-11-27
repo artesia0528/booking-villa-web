@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { ArrowLeft } from '@lucide/vue'
 import { onMounted } from 'vue'
 import { useAdminBookings } from '~/features/admin/composables/useAdminBookings'
 
@@ -27,7 +28,8 @@ onMounted(() => { void admin.loadDetail(code.value) })
   <main class="min-h-screen bg-sand py-16">
     <AppSection>
       <NuxtLink :to="localePath('/admin')" class="text-sm font-semibold text-lagoon hover:underline">
-        ← {{ t('admin.back') }}
+        <ArrowLeft class="inline size-4 align-[-0.2em]" aria-hidden="true" />
+        {{ t('admin.back') }}
       </NuxtLink>
       <ErrorState v-if="admin.error.value" class="mt-8" :description="admin.error.value" />
       <div class="mt-8">

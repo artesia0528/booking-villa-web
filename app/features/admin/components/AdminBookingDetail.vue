@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { ArrowRight } from '@lucide/vue'
 import type { AdminBookingDetail } from '#shared/types/admin'
 
 const props = defineProps<{
@@ -38,7 +39,11 @@ const { t } = useI18n()
       </div>
       <div>
         <dt class="text-ink/70">{{ t('admin.dates') }}</dt>
-        <dd class="font-semibold text-ink">{{ props.booking.checkIn }} → {{ props.booking.checkOut }}</dd>
+        <dd class="font-semibold text-ink">
+          {{ props.booking.checkIn }}
+          <ArrowRight class="mx-1 inline size-3.5 align-[-0.2em] text-ink/70" aria-hidden="true" />
+          {{ props.booking.checkOut }}
+        </dd>
         <dd class="text-ink/80">
           {{ props.booking.adults }} {{ t('form.adults').toLowerCase() }},
           {{ props.booking.children }} {{ t('form.children').toLowerCase() }}

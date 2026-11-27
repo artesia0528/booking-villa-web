@@ -25,6 +25,7 @@ export const contentPages = pgTable('content_pages', {
   seoTitle: text('seo_title'),
   seoDescription: text('seo_description'),
   ogImageUrl: text('og_image_url'),
+  heroImageUrl: text('hero_image_url'),
   published: boolean('published').notNull().default(false),
   createdAt: timestamp('created_at', { withTimezone: true }).notNull().defaultNow(),
   updatedAt: timestamp('updated_at', { withTimezone: true })

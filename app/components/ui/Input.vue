@@ -7,12 +7,14 @@ const props = withDefaults(defineProps<{
   min?: string | number
   max?: string | number
   placeholder?: string
+  invalid?: boolean
 }>(), {
   type: 'text',
   modelValue: undefined,
   min: undefined,
   max: undefined,
-  placeholder: undefined
+  placeholder: undefined,
+  invalid: false
 })
 
 const emit = defineEmits<{
@@ -33,7 +35,9 @@ function onInput(event: Event) {
     :min="props.min"
     :max="props.max"
     :placeholder="props.placeholder"
-    class="h-11 w-full rounded-md border border-dune bg-sand px-3 text-sm text-ink placeholder:text-ink/60 focus-visible:ring-2 focus-visible:ring-lagoon"
+    :aria-invalid="props.invalid || undefined"
+    class="h-12 w-full rounded-sm border border-dune bg-sand px-3 text-sm text-ink placeholder:text-ink/70 focus-visible:border-lagoon focus-visible:ring-2 focus-visible:ring-lagoon/30"
+    :class="props.invalid && 'border-clay-dark'"
     @input="onInput"
   >
 </template>

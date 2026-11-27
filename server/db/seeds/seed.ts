@@ -1,12 +1,21 @@
 import { and, eq } from 'drizzle-orm'
 import { drizzle } from 'drizzle-orm/postgres-js'
 import postgres from 'postgres'
+import { createStorageProvider } from '../../providers/storage'
 import * as schema from '../schema'
 import { seedMarketing } from './marketing'
 
 const connectionString = process.env.DATABASE_URL ?? 'postgres://postgres:postgres@localhost:5432/booking_villa'
 const client = postgres(connectionString, { max: 1 })
 const db = drizzle(client, { schema })
+const storage = createStorageProvider({
+  accountId: process.env.NUXT_R2_ACCOUNT_ID ?? '',
+  accessKeyId: process.env.NUXT_R2_ACCESS_KEY_ID ?? '',
+  secretAccessKey: process.env.NUXT_R2_SECRET_ACCESS_KEY ?? '',
+  bucket: process.env.NUXT_R2_BUCKET ?? '',
+  publicBaseUrl: process.env.NUXT_R2_PUBLIC_BASE_URL ?? '',
+  region: process.env.NUXT_R2_REGION ?? 'auto'
+})
 
 const slug = 'sample-villa'
 
@@ -26,7 +35,7 @@ if (!villa) {
   throw new Error(`Unable to load seed villa: ${slug}`)
 }
 
-await seedMarketing(db, villa.id)
+await seedMarketing(db, villa.id, storage)
 
 await db.insert(schema.villaTranslations).values([
   { villaId: villa.id, locale: 'en', name: 'Sample Villa', description: 'Placeholder villa for local development.' },

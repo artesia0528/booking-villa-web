@@ -46,18 +46,37 @@ export async function findHeroImages(villaIds: string[]) {
     return []
   }
 
-  return db.select({
+  const columns = {
     villaId: villaImages.villaId,
     url: villaImages.url,
     alt: villaImages.alt,
+    caption: villaImages.caption,
     isHero: villaImages.isHero
-  }).from(villaImages).where(inArray(villaImages.villaId, villaIds)).orderBy(asc(villaImages.sortOrder))
+  }
+  const heroes = await db.select(columns).from(villaImages).where(and(
+    inArray(villaImages.villaId, villaIds),
+    eq(villaImages.isHero, true)
+  )).orderBy(asc(villaImages.sortOrder))
+
+  const covered = new Set(heroes.map((row) => row.villaId))
+  const missing = villaIds.filter((id) => !covered.has(id))
+  if (missing.length === 0) {
+    return heroes
+  }
+
+  const fallback = await db.select(columns).from(villaImages).where(and(
+    inArray(villaImages.villaId, missing),
+    eq(villaImages.isHero, false)
+  )).orderBy(asc(villaImages.sortOrder))
+
+  return [...heroes, ...fallback]
 }
 
 export async function findImages(villaId: string) {
   return db.select({
     url: villaImages.url,
     alt: villaImages.alt,
+    caption: villaImages.caption,
     category: villaImages.category,
     mediaType: villaImages.mediaType,
     sortOrder: villaImages.sortOrder,
@@ -77,7 +96,9 @@ export async function findGalleryItems(input: {
     villaName: villas.name,
     url: villaImages.url,
     alt: villaImages.alt,
+    caption: villaImages.caption,
     category: villaImages.category,
+    locale: villaImages.locale,
     mediaType: villaImages.mediaType,
     sortOrder: villaImages.sortOrder,
     isHero: villaImages.isHero

@@ -17,7 +17,7 @@ const href = computed(() => {
   return value ? `https://wa.me/${value.replace(/\D/g, '')}` : ''
 })
 const classes = computed(() => cn(
-  'inline-flex min-h-11 items-center justify-center rounded-md border border-lagoon px-5 text-sm font-semibold text-lagoon transition-colors hover:bg-lagoon hover:text-sand',
+  'inline-flex min-h-12 items-center justify-center rounded-full border-[1.5px] border-lagoon px-5 text-[0.9375rem] font-medium text-lagoon transition-colors hover:bg-lagoon hover:text-sand',
   props.block && 'w-full',
   props.compact && 'px-4'
 ))

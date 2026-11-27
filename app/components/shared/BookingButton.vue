@@ -14,11 +14,11 @@ const props = withDefaults(defineProps<{
 })
 
 const classes = computed(() => cn(
-  'inline-flex min-h-11 items-center justify-center rounded-md px-5 text-sm font-semibold transition-colors',
+  'inline-flex min-h-12 items-center justify-center rounded-full px-5 text-[0.9375rem] font-medium transition-colors',
   props.block && 'w-full',
   props.compact && 'px-4',
   props.variant === 'primary' && 'bg-clay-dark text-sand hover:bg-clay',
-  props.variant === 'secondary' && 'border border-lagoon text-lagoon hover:bg-lagoon hover:text-sand',
+  props.variant === 'secondary' && 'border-[1.5px] border-lagoon text-lagoon hover:bg-lagoon hover:text-sand',
   props.variant === 'text' && 'text-lagoon underline-offset-4 hover:underline'
 ))
 </script>

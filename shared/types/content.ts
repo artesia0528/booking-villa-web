@@ -12,6 +12,7 @@ export interface ContentPage {
   seoTitle: string | null
   seoDescription: string | null
   ogImageUrl: string | null
+  heroImageUrl: string | null
 }
 
 export interface ContentBlock {
@@ -33,6 +34,7 @@ export interface GalleryItem {
   villaName: string
   url: string
   alt: string | null
+  caption: string | null
   category: string
   mediaType: MediaType
   sortOrder: number

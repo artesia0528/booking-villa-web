@@ -1,8 +1,12 @@
 <script setup lang="ts">
+import { Menu, X } from '@lucide/vue'
+import { useCurrency } from '~/features/currency'
+
 const { t } = useI18n()
 const localePath = useLocalePath()
 const route = useRoute()
 const menuOpen = ref(false)
+const { displayCurrency } = useCurrency()
 
 const navItems = computed(() => [
   {
@@ -48,7 +52,8 @@ onKeyStroke('Escape', () => { menuOpen.value = false })
         </NuxtLink>
       </nav>
 
-      <div class="hidden items-center justify-end gap-4 md:flex">
+      <div class="hidden items-center justify-end gap-3 md:flex">
+        <CurrencySwitcher v-model="displayCurrency" compact />
         <LanguageSwitcher compact />
         <BookingButton :to="bookingTarget" compact />
       </div>
@@ -60,10 +65,7 @@ onKeyStroke('Escape', () => { menuOpen.value = false })
         aria-controls="mobile-nav"
         @click="menuOpen = !menuOpen"
       >
-        <span class="flex h-4 w-4 flex-col justify-center gap-1" aria-hidden="true">
-          <span class="block h-px w-full bg-ink" />
-          <span class="block h-px w-full bg-ink" />
-        </span>
+        <component :is="menuOpen ? X : Menu" :size="18" aria-hidden="true" />
         {{ menuOpen ? t('nav.close') : t('nav.menu') }}
       </button>
     </div>
@@ -82,10 +84,16 @@ onKeyStroke('Escape', () => { menuOpen.value = false })
           {{ item.label }}
         </NuxtLink>
         <div class="mt-4 flex items-center justify-between gap-4">
-          <span class="text-xs font-semibold tracking-[0.14em] text-ink/60 uppercase">
+          <span class="text-xs font-semibold tracking-[0.14em] text-ink/70 uppercase">
             {{ t('form.language') }}
           </span>
           <LanguageSwitcher compact />
+        </div>
+        <div class="mt-3 flex items-center justify-between gap-4">
+          <span class="text-xs font-semibold tracking-[0.14em] text-ink/70 uppercase">
+            {{ t('form.currency') }}
+          </span>
+          <CurrencySwitcher v-model="displayCurrency" compact />
         </div>
         <BookingButton :to="bookingTarget" block class="mt-4" />
       </nav>

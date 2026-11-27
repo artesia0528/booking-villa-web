@@ -1,6 +1,6 @@
 import { z } from 'zod'
 
-const dateString = z.string()
+export const dateString = z.string()
   .regex(/^\d{4}-\d{2}-\d{2}$/, 'Expected YYYY-MM-DD')
   .refine((value) => {
     const date = new Date(`${value}T00:00:00Z`)

@@ -24,7 +24,7 @@ const bookingTarget = computed(() => localePath('/villas'))
         </div>
 
         <nav class="md:col-span-3" :aria-label="t('nav.footer')">
-          <h2 class="mb-4 text-xs font-semibold tracking-[0.14em] text-ink/60 uppercase">
+          <h2 class="mb-4 text-xs font-semibold tracking-[0.14em] text-ink/70 uppercase">
             {{ t('footer.explore') }}
           </h2>
           <ul class="space-y-1">
@@ -40,12 +40,12 @@ const bookingTarget = computed(() => localePath('/villas'))
         </nav>
 
         <div class="md:col-span-4 lg:col-span-3">
-          <h2 class="mb-4 text-xs font-semibold tracking-[0.14em] text-ink/60 uppercase">
+          <h2 class="mb-4 text-xs font-semibold tracking-[0.14em] text-ink/70 uppercase">
             {{ t('footer.stay') }}
           </h2>
           <BookingButton :to="bookingTarget" block />
           <div class="mt-4 flex items-center justify-between gap-4">
-            <span class="text-xs font-semibold tracking-[0.14em] text-ink/60 uppercase">
+            <span class="text-xs font-semibold tracking-[0.14em] text-ink/70 uppercase">
               {{ t('form.language') }}
             </span>
             <LanguageSwitcher compact />
@@ -54,7 +54,7 @@ const bookingTarget = computed(() => localePath('/villas'))
       </div>
 
       <div class="mt-12 border-t border-dune pt-6">
-        <p class="text-xs leading-5 text-ink/60">
+        <p class="text-xs leading-5 text-ink/70">
           {{ t('footer.preview') }}
         </p>
       </div>

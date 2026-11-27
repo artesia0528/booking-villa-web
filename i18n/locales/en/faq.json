@@ -1,0 +1,16 @@
+{
+  "faq": {
+    "arrival": {
+      "question": "When can I check in?",
+      "answer": "Check-in and check-out times will be confirmed with verified property details before launch."
+    },
+    "payment": {
+      "question": "How do I pay?",
+      "answer": "Direct bookings are paid through the secure hosted checkout. Payment status updates on your booking page."
+    },
+    "cancellation": {
+      "question": "What is the cancellation policy?",
+      "answer": "The policy will be published once confirmed by the villa."
+    }
+  }
+}

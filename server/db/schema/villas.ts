@@ -61,6 +61,7 @@ export const villaImages = pgTable('villa_images', {
   villaId: uuid('villa_id').notNull().references(() => villas.id, { onDelete: 'cascade' }),
   url: text('url').notNull(),
   alt: text('alt'),
+  caption: text('caption'),
   locale: localeCode('locale'),
   category: text('category').notNull().default('villa'),
   mediaType: mediaType('media_type').notNull().default('image'),
@@ -69,7 +70,10 @@ export const villaImages = pgTable('villa_images', {
   createdAt: timestamp('created_at', { withTimezone: true }).notNull().defaultNow()
 }, (table) => [
   index('villa_images_villa_idx').on(table.villaId),
+  uniqueIndex('villa_images_villa_url_idx').on(table.villaId, table.url),
+  index('villa_images_hero_order_idx').on(table.villaId, table.isHero, table.sortOrder),
   index('villa_images_category_idx').on(table.category),
+  uniqueIndex('villa_images_one_hero_idx').on(table.villaId).where(sql`is_hero`),
   check('villa_images_sort_chk', sql`sort_order >= 0`),
   check('villa_images_category_chk', sql`length(category) > 0`)
 ])

@@ -1,0 +1,98 @@
+{
+  "villas": {
+    "eyebrow": "Koleksi",
+    "title": "Pilih villa",
+    "intro": "Jelajahi villa, lalu buka salah satu untuk melihat tanggal, harga, dan pemesanan langsung.",
+    "browseCollection": "Jelajahi koleksi",
+    "collectionTitle": "Pilihan tempat menginap",
+    "collectionIntro": "Bandingkan setiap ruang, lalu buka villa untuk melihat tanggal dan detail pemesanan.",
+    "collectionCount": "{count} pilihan menginap",
+    "emptyTitle": "Koleksi sedang disiapkan",
+    "emptyIntro": "Tanyakan kepada host tentang rencana menginap dan ketersediaan.",
+    "closingTitle": "Butuh bantuan memilih?",
+    "closing": "Butuh detail tertentu dikonfirmasi sebelum memesan? Tanyakan langsung kepada host."
+  },
+  "hub": {
+    "breadcrumb": "Breadcrumb",
+    "anchorLabel": "Bagian villa",
+    "galleryTitle": "Galeri",
+    "galleryIntro": "Caption foto dan gambar properti akan diganti dengan media terverifikasi sebelum peluncuran.",
+    "galleryLabel": "Karusel foto villa",
+    "galleryPrevious": "Foto sebelumnya",
+    "galleryNext": "Foto berikutnya",
+    "aboutTitle": "Tentang villa ini",
+    "locationTitle": "Lokasi",
+    "locationIntro": "Arah dan jarak terverifikasi akan ditambahkan sebelum peluncuran.",
+    "facilitiesTitle": "Fasilitas",
+    "facility1Title": "Kolam renang",
+    "facility1Body": "Detail kolam renang akan dikonfirmasi dengan pemilik.",
+    "facility2Title": "Wi-Fi",
+    "facility2Body": "Detail jangkauan dan akses akan dikonfirmasi dengan pemilik.",
+    "facility3Title": "Dapur",
+    "facility3Body": "Fasilitas dapur akan dikonfirmasi dengan pemilik.",
+    "faqTitle": "Yang perlu diketahui",
+    "bookingTitle": "Periksa tanggal Anda",
+    "bookingIntro": "Ajukan pemesanan langsung dengan harga yang dihitung server. Pembayaran dilakukan pada langkah berikutnya."
+  },
+  "facts": {
+    "guests": "{count} tamu",
+    "bedrooms": "{count} kamar tidur",
+    "bathrooms": "{count} kamar mandi",
+    "from": "Mulai",
+    "perNight": "/ malam",
+    "upTo": "Hingga {count} tamu"
+  },
+  "booking": {
+    "checkDates": "Periksa tanggal Anda",
+    "chooseDates": "Pilih tanggal Anda",
+    "available": "Tanggal ini tersedia.",
+    "notAvailable": "Tanggal ini tidak tersedia.",
+    "minNights": "Menginap minimal {count} malam.",
+    "quotePlaceholder": "Harga placeholder menunggu tarif terverifikasi."
+  },
+  "amenities": {
+    "pool": "Kolam renang pribadi [PLACEHOLDER]",
+    "wifi": "Wi-Fi [PLACEHOLDER]",
+    "kitchen": "Dapur [PLACEHOLDER]",
+    "airConditioning": "Pendingin ruangan [PLACEHOLDER]",
+    "parking": "Parkir [PLACEHOLDER]",
+    "breakfast": "Sarapan [PLACEHOLDER]",
+    "housekeeping": "Housekeeping [PLACEHOLDER]"
+  },
+  "reviews": {
+    "title": "Ulasan tamu",
+    "placeholderTitle": "Ulasan menunggu verifikasi",
+    "placeholderBody": "Ulasan tamu terverifikasi akan ditambahkan sebelum peluncuran. Rating dan testimoni tidak ditampilkan sampai saat itu.",
+    "quotePlaceholder": "[PLACEHOLDER] Ulasan tamu terverifikasi menunggu."
+  },
+  "mock": {
+    "main": {
+      "name": "Beachfront Main Villa",
+      "summary": "Villa tepi pantai dengan ruang hidup yang tenang dan terbuka. [PLACEHOLDER]",
+      "description": "Basis tenang untuk pagi yang lambat dan makan malam yang panjang. [PLACEHOLDER] Tata letak, pemandangan, dan fasilitas menunggu konfirmasi pemilik."
+    },
+    "garden": {
+      "name": "Garden Suite",
+      "summary": "Suite menghadap taman untuk suasana yang lebih teduh. [PLACEHOLDER]",
+      "description": "Menginap menghadap taman dengan ruang untuk bersantai. [PLACEHOLDER] Detail kamar dan pemandangan menunggu konfirmasi pemilik."
+    },
+    "poolside": {
+      "name": "Poolside Suite",
+      "summary": "Suite di tepi kolam dengan alur dalam-luar yang mudah. [PLACEHOLDER]",
+      "description": "Basis di tepi kolam untuk grup kecil. [PLACEHOLDER] Akses kolam dan detail kamar menunggu konfirmasi pemilik."
+    }
+  },
+  "villa": {
+    "area": "[PLACEHOLDER] Area di Bali",
+    "description": "Villa tepi pantai yang tenang untuk grup kecil. [PLACEHOLDER] Detail properti dan lokasi menunggu verifikasi.",
+    "address": "[PLACEHOLDER] Alamat lengkap menunggu verifikasi"
+  },
+  "photos": {
+    "exterior": "Foto placeholder eksterior villa",
+    "living": "Foto placeholder ruang tamu",
+    "bedroom": "Foto placeholder kamar tidur",
+    "pool": "Foto placeholder kolam renang",
+    "bath": "Foto placeholder kamar mandi",
+    "breakfast": "Foto placeholder sarapan"
+  }
+}

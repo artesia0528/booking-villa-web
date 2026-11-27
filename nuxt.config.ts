@@ -25,12 +25,34 @@ export default defineNuxtConfig({
   imports: {
     dirs: ['~/features/**/composables', '~/features/**/utils']
   },
+  fonts: {
+    families: [
+      { name: 'Cormorant Garamond', provider: 'google', weights: [500, 600] },
+      { name: 'Plus Jakarta Sans', provider: 'google', weights: [400, 500, 600] }
+    ]
+  },
   i18n: {
     strategy: 'prefix',
     defaultLocale: 'en',
+    detectBrowserLanguage: {
+      useCookie: true,
+      cookieKey: 'villa-locale',
+      redirectOn: 'root',
+      alwaysRedirect: false
+    },
     locales: [
-      { code: 'en', name: 'English', language: 'en-US', files: ['en.json', 'en/public.json'] },
-      { code: 'id', name: 'Bahasa Indonesia', language: 'id-ID', files: ['id.json', 'id/public.json'] }
+      {
+        code: 'en',
+        name: 'English',
+        language: 'en-US',
+        files: ['en/common.json', 'en/home.json', 'en/units.json', 'en/booking.json', 'en/faq.json', 'en/seo.json', 'en/admin.json']
+      },
+      {
+        code: 'id',
+        name: 'Bahasa Indonesia',
+        language: 'id-ID',
+        files: ['id/common.json', 'id/home.json', 'id/units.json', 'id/booking.json', 'id/faq.json', 'id/seo.json', 'id/admin.json']
+      }
     ]
   },
   shadcn: {
@@ -43,6 +65,12 @@ export default defineNuxtConfig({
     betterAuthUrl: process.env.BETTER_AUTH_URL ?? 'http://localhost:3000',
     xenditSecretKey: process.env.XENDIT_SECRET_KEY ?? '',
     xenditWebhookToken: process.env.XENDIT_WEBHOOK_TOKEN ?? '',
+    r2AccountId: process.env.NUXT_R2_ACCOUNT_ID ?? '',
+    r2AccessKeyId: process.env.NUXT_R2_ACCESS_KEY_ID ?? '',
+    r2SecretAccessKey: process.env.NUXT_R2_SECRET_ACCESS_KEY ?? '',
+    r2Bucket: process.env.NUXT_R2_BUCKET ?? '',
+    r2PublicBaseUrl: process.env.NUXT_R2_PUBLIC_BASE_URL ?? '',
+    r2Region: process.env.NUXT_R2_REGION ?? 'auto',
     public: {
       siteUrl: process.env.NUXT_PUBLIC_SITE_URL ?? 'http://localhost:3000',
       whatsappNumber: process.env.NUXT_PUBLIC_WHATSAPP_NUMBER ?? ''

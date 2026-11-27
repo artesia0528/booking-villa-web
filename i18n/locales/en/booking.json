@@ -1,0 +1,67 @@
+{
+  "booking": {
+    "title": "Your booking",
+    "intro": "Your dates are held while payment is completed.",
+    "reference": "Booking reference",
+    "statusLabel": "Booking status",
+    "paymentTitle": "Payment",
+    "paymentIntro": "Pay securely through the hosted checkout to confirm the stay.",
+    "confirmed": "Confirmed",
+    "hold": "Held for payment",
+    "pending_request": "Request pending",
+    "cancelled": "Cancelled",
+    "expired": "Expired",
+    "pending": "Awaiting payment",
+    "paid": "Paid",
+    "failed": "Payment failed",
+    "refunded": "Refunded",
+    "returnSuccess": "You returned from checkout. Payment status updates here when Xendit confirms it.",
+    "returnCancel": "Checkout was cancelled. Your hold remains until it expires.",
+    "expiresAt": "Hold expires",
+    "paymentPendingNote": "Refresh happens automatically while the payment is pending.",
+    "paymentPaidNote": "Payment received. This booking is confirmed.",
+    "paymentFailedNote": "Payment was not completed. You can start a new checkout while the hold is active.",
+    "notFound": "We could not find this booking.",
+    "nights": "Nights",
+    "guests": "Guests",
+    "checkout": {
+      "title": "Checkout",
+      "intro": "The checkout flow is being prepared.",
+      "placeholder": "Direct booking checkout will be implemented after the booking logic is approved. No payment is taken on this page."
+    },
+    "status": {
+      "title": "Booking status",
+      "intro": "Booking lookup and status will be available after checkout is implemented.",
+      "placeholder": "This is a route stub. No booking data is loaded and no payment is processed."
+    }
+  },
+  "availability": {
+    "available": "These dates are available.",
+    "unavailable": "These dates are not available. Try another range.",
+    "quoteNeeded": "Choose valid dates to see the price."
+  },
+  "pricing": {
+    "baseNight": "Base nights",
+    "season": "Season adjustment",
+    "specialDay": "Special day adjustment",
+    "weekend": "Weekend adjustment",
+    "extraGuest": "Extra guests",
+    "fee": "Fee",
+    "discount": "Length-of-stay discount",
+    "tax": "Tax",
+    "cleaningFee": "Cleaning fee",
+    "serviceFee": "Service fee"
+  },
+  "source": {
+    "website": "Website",
+    "whatsapp": "WhatsApp",
+    "booking_com": "Booking.com"
+  },
+  "season": {
+    "dry": "Dry season",
+    "rainy": "Rainy season",
+    "high": "High season",
+    "peak": "Peak season",
+    "special": "Special day"
+  }
+}
